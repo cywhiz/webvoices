@@ -1,0 +1,4110 @@
+{
+  "af-ZA": {
+    "lang": "Afrikaans (South Africa)",
+    "voices": [
+      {
+        "voiceId": "af-ZA-AdriNeural",
+        "name": "Adri",
+        "gender": "female",
+        "voiceName": "Microsoft Adri Online (Natural) - Afrikaans (South Africa)"
+      },
+      {
+        "voiceId": "af-ZA-WillemNeural",
+        "name": "Willem",
+        "gender": "male",
+        "voiceName": "Microsoft Willem Online (Natural) - Afrikaans (South Africa)"
+      }
+    ]
+  },
+  "am-ET": {
+    "lang": "Amharic (Ethiopia)",
+    "voices": [
+      {
+        "voiceId": "am-ET-MekdesNeural",
+        "name": "Mekdes",
+        "gender": "female",
+        "voiceName": "Microsoft Mekdes Online (Natural) - Amharic (Ethiopia)"
+      },
+      {
+        "voiceId": "am-ET-AmehaNeural",
+        "name": "Ameha",
+        "gender": "male",
+        "voiceName": "Microsoft Ameha Online (Natural) - Amharic (Ethiopia)"
+      }
+    ]
+  },
+  "ar-AE": {
+    "lang": "Arabic (United Arab Emirates)",
+    "voices": [
+      {
+        "voiceId": "ar-AE-FatimaNeural",
+        "name": "Fatima",
+        "gender": "female",
+        "voiceName": "Microsoft Fatima Online (Natural) - Arabic (United Arab Emirates)"
+      },
+      {
+        "voiceId": "ar-AE-HamdanNeural",
+        "name": "Hamdan",
+        "gender": "male",
+        "voiceName": "Microsoft Hamdan Online (Natural) - Arabic (United Arab Emirates)"
+      }
+    ]
+  },
+  "ar-BH": {
+    "lang": "Arabic (Bahrain)",
+    "voices": [
+      {
+        "voiceId": "ar-BH-LailaNeural",
+        "name": "Laila",
+        "gender": "female",
+        "voiceName": "Microsoft Laila Online (Natural) - Arabic (Bahrain)"
+      },
+      {
+        "voiceId": "ar-BH-AliNeural",
+        "name": "Ali",
+        "gender": "male",
+        "voiceName": "Microsoft Ali Online (Natural) - Arabic (Bahrain)"
+      }
+    ]
+  },
+  "ar-DZ": {
+    "lang": "Arabic (Algeria)",
+    "voices": [
+      {
+        "voiceId": "ar-DZ-AminaNeural",
+        "name": "Amina",
+        "gender": "female",
+        "voiceName": "Microsoft Amina Online (Natural) - Arabic (Algeria)"
+      },
+      {
+        "voiceId": "ar-DZ-IsmaelNeural",
+        "name": "Ismael",
+        "gender": "male",
+        "voiceName": "Microsoft Ismael Online (Natural) - Arabic (Algeria)"
+      }
+    ]
+  },
+  "ar-EG": {
+    "lang": "Arabic (Egypt)",
+    "voices": [
+      {
+        "voiceId": "ar-EG-SalmaNeural",
+        "name": "Salma",
+        "gender": "female",
+        "voiceName": "Microsoft Salma Online (Natural) - Arabic (Egypt)"
+      },
+      {
+        "voiceId": "ar-EG-ShakirNeural",
+        "name": "Shakir",
+        "gender": "male",
+        "voiceName": "Microsoft Shakir Online (Natural) - Arabic (Egypt)"
+      }
+    ]
+  },
+  "ar-IQ": {
+    "lang": "Arabic (Iraq)",
+    "voices": [
+      {
+        "voiceId": "ar-IQ-RanaNeural",
+        "name": "Rana",
+        "gender": "female",
+        "voiceName": "Microsoft Rana Online (Natural) - Arabic (Iraq)"
+      },
+      {
+        "voiceId": "ar-IQ-BasselNeural",
+        "name": "Bassel",
+        "gender": "male",
+        "voiceName": "Microsoft Bassel Online (Natural) - Arabic (Iraq)"
+      }
+    ]
+  },
+  "ar-JO": {
+    "lang": "Arabic (Jordan)",
+    "voices": [
+      {
+        "voiceId": "ar-JO-SanaNeural",
+        "name": "Sana",
+        "gender": "female",
+        "voiceName": "Microsoft Sana Online (Natural) - Arabic (Jordan)"
+      },
+      {
+        "voiceId": "ar-JO-TaimNeural",
+        "name": "Taim",
+        "gender": "male",
+        "voiceName": "Microsoft Taim Online (Natural) - Arabic (Jordan)"
+      }
+    ]
+  },
+  "ar-KW": {
+    "lang": "Arabic (Kuwait)",
+    "voices": [
+      {
+        "voiceId": "ar-KW-NouraNeural",
+        "name": "Noura",
+        "gender": "female",
+        "voiceName": "Microsoft Noura Online (Natural) - Arabic (Kuwait)"
+      },
+      {
+        "voiceId": "ar-KW-FahedNeural",
+        "name": "Fahed",
+        "gender": "male",
+        "voiceName": "Microsoft Fahed Online (Natural) - Arabic (Kuwait)"
+      }
+    ]
+  },
+  "ar-LB": {
+    "lang": "Arabic (Lebanon)",
+    "voices": [
+      {
+        "voiceId": "ar-LB-LaylaNeural",
+        "name": "Layla",
+        "gender": "female",
+        "voiceName": "Microsoft Layla Online (Natural) - Arabic (Lebanon)"
+      },
+      {
+        "voiceId": "ar-LB-RamiNeural",
+        "name": "Rami",
+        "gender": "male",
+        "voiceName": "Microsoft Rami Online (Natural) - Arabic (Lebanon)"
+      }
+    ]
+  },
+  "ar-LY": {
+    "lang": "Arabic (Libya)",
+    "voices": [
+      {
+        "voiceId": "ar-LY-ImanNeural",
+        "name": "Iman",
+        "gender": "female",
+        "voiceName": "Microsoft Iman Online (Natural) - Arabic (Libya)"
+      },
+      {
+        "voiceId": "ar-LY-OmarNeural",
+        "name": "Omar",
+        "gender": "male",
+        "voiceName": "Microsoft Omar Online (Natural) - Arabic (Libya)"
+      }
+    ]
+  },
+  "ar-MA": {
+    "lang": "Arabic (Morocco)",
+    "voices": [
+      {
+        "voiceId": "ar-MA-MounaNeural",
+        "name": "Mouna",
+        "gender": "female",
+        "voiceName": "Microsoft Mouna Online (Natural) - Arabic (Morocco)"
+      },
+      {
+        "voiceId": "ar-MA-JamalNeural",
+        "name": "Jamal",
+        "gender": "male",
+        "voiceName": "Microsoft Jamal Online (Natural) - Arabic (Morocco)"
+      }
+    ]
+  },
+  "ar-OM": {
+    "lang": "Arabic (Oman)",
+    "voices": [
+      {
+        "voiceId": "ar-OM-AyshaNeural",
+        "name": "Aysha",
+        "gender": "female",
+        "voiceName": "Microsoft Aysha Online (Natural) - Arabic (Oman)"
+      },
+      {
+        "voiceId": "ar-OM-AbdullahNeural",
+        "name": "Abdullah",
+        "gender": "male",
+        "voiceName": "Microsoft Abdullah Online (Natural) - Arabic (Oman)"
+      }
+    ]
+  },
+  "ar-QA": {
+    "lang": "Arabic (Qatar)",
+    "voices": [
+      {
+        "voiceId": "ar-QA-AmalNeural",
+        "name": "Amal",
+        "gender": "female",
+        "voiceName": "Microsoft Amal Online (Natural) - Arabic (Qatar)"
+      },
+      {
+        "voiceId": "ar-QA-MoazNeural",
+        "name": "Moaz",
+        "gender": "male",
+        "voiceName": "Microsoft Moaz Online (Natural) - Arabic (Qatar)"
+      }
+    ]
+  },
+  "ar-SA": {
+    "lang": "Arabic (Saudi Arabia)",
+    "voices": [
+      {
+        "voiceId": "ar-SA-ZariyahNeural",
+        "name": "Zariyah",
+        "gender": "female",
+        "voiceName": "Microsoft Zariyah Online (Natural) - Arabic (Saudi Arabia)"
+      },
+      {
+        "voiceId": "ar-SA-HamedNeural",
+        "name": "Hamed",
+        "gender": "male",
+        "voiceName": "Microsoft Hamed Online (Natural) - Arabic (Saudi Arabia)"
+      }
+    ]
+  },
+  "ar-SY": {
+    "lang": "Arabic (Syria)",
+    "voices": [
+      {
+        "voiceId": "ar-SY-AmanyNeural",
+        "name": "Amany",
+        "gender": "female",
+        "voiceName": "Microsoft Amany Online (Natural) - Arabic (Syria)"
+      },
+      {
+        "voiceId": "ar-SY-LaithNeural",
+        "name": "Laith",
+        "gender": "male",
+        "voiceName": "Microsoft Laith Online (Natural) - Arabic (Syria)"
+      }
+    ]
+  },
+  "ar-TN": {
+    "lang": "Arabic (Tunisia)",
+    "voices": [
+      {
+        "voiceId": "ar-TN-ReemNeural",
+        "name": "Reem",
+        "gender": "female",
+        "voiceName": "Microsoft Reem Online (Natural) - Arabic (Tunisia)"
+      },
+      {
+        "voiceId": "ar-TN-HediNeural",
+        "name": "Hedi",
+        "gender": "male",
+        "voiceName": "Microsoft Hedi Online (Natural) - Arabic (Tunisia)"
+      }
+    ]
+  },
+  "ar-YE": {
+    "lang": "Arabic (Yemen)",
+    "voices": [
+      {
+        "voiceId": "ar-YE-MaryamNeural",
+        "name": "Maryam",
+        "gender": "female",
+        "voiceName": "Microsoft Maryam Online (Natural) - Arabic (Yemen)"
+      },
+      {
+        "voiceId": "ar-YE-SalehNeural",
+        "name": "Saleh",
+        "gender": "male",
+        "voiceName": "Microsoft Saleh Online (Natural) - Arabic (Yemen)"
+      }
+    ]
+  },
+  "as-IN": {
+    "lang": "Assamese (India)",
+    "voices": [
+      {
+        "voiceId": "as-IN-YashicaNeural",
+        "name": "Yashica",
+        "gender": "female"
+      },
+      {
+        "voiceId": "as-IN-PriyomNeural",
+        "name": "Priyom",
+        "gender": "male"
+      }
+    ]
+  },
+  "az-AZ": {
+    "lang": "Azerbaijani (Latin, Azerbaijan)",
+    "voices": [
+      {
+        "voiceId": "az-AZ-BanuNeural",
+        "name": "Banu",
+        "gender": "female",
+        "voiceName": "Microsoft Banu Online (Natural) - Azerbaijani (Azerbaijan)"
+      },
+      {
+        "voiceId": "az-AZ-BabekNeural",
+        "name": "Babek",
+        "gender": "male",
+        "voiceName": "Microsoft Babek Online (Natural) - Azerbaijani (Azerbaijan)"
+      }
+    ]
+  },
+  "bg-BG": {
+    "lang": "Bulgarian (Bulgaria)",
+    "voices": [
+      {
+        "voiceId": "bg-BG-KalinaNeural",
+        "name": "Kalina",
+        "gender": "female",
+        "voiceName": "Microsoft Kalina Online (Natural) - Bulgarian (Bulgaria)"
+      },
+      {
+        "voiceId": "bg-BG-BorislavNeural",
+        "name": "Borislav",
+        "gender": "male",
+        "voiceName": "Microsoft Borislav Online (Natural) - Bulgarian (Bulgaria)"
+      }
+    ]
+  },
+  "bn-BD": {
+    "lang": "Bangla (Bangladesh)",
+    "voices": [
+      {
+        "voiceId": "bn-BD-NabanitaNeural",
+        "name": "Nabanita",
+        "gender": "female",
+        "voiceName": "Microsoft Nabanita Online (Natural) - Bangla (Bangladesh)"
+      },
+      {
+        "voiceId": "bn-BD-PradeepNeural",
+        "name": "Pradeep",
+        "gender": "male",
+        "voiceName": "Microsoft Pradeep Online (Natural) - Bangla (Bangladesh)"
+      }
+    ]
+  },
+  "bn-IN": {
+    "lang": "Bengali (India)",
+    "voices": [
+      {
+        "voiceId": "bn-IN-TanishaaNeural",
+        "name": "Tanishaa",
+        "gender": "female",
+        "voiceName": "Microsoft Tanishaa Online (Natural) - Bengali (India)"
+      },
+      {
+        "voiceId": "bn-IN-BashkarNeural",
+        "name": "Bashkar",
+        "gender": "male",
+        "voiceName": "Microsoft Bashkar Online (Natural) - Bangla (India)"
+      }
+    ]
+  },
+  "bs-BA": {
+    "lang": "Bosnian (Bosnia and Herzegovina)",
+    "voices": [
+      {
+        "voiceId": "bs-BA-VesnaNeural",
+        "name": "Vesna",
+        "gender": "female",
+        "voiceName": "Microsoft Vesna Online (Natural) - Bosnian (Bosnia and Herzegovina)"
+      },
+      {
+        "voiceId": "bs-BA-GoranNeural",
+        "name": "Goran",
+        "gender": "male",
+        "voiceName": "Microsoft Goran Online (Natural) - Bosnian (Bosnia)"
+      }
+    ]
+  },
+  "ca-ES": {
+    "lang": "Catalan",
+    "voices": [
+      {
+        "voiceId": "ca-ES-JoanaNeural",
+        "name": "Joana",
+        "gender": "female",
+        "voiceName": "Microsoft Joana Online (Natural) - Catalan"
+      },
+      {
+        "voiceId": "ca-ES-EnricNeural",
+        "name": "Enric",
+        "gender": "male",
+        "voiceName": "Microsoft Enric Online (Natural) - Catalan"
+      },
+      {
+        "voiceId": "ca-ES-AlbaNeural",
+        "name": "Alba",
+        "gender": "female"
+      }
+    ]
+  },
+  "cs-CZ": {
+    "lang": "Czech (Czechia)",
+    "voices": [
+      {
+        "voiceId": "cs-CZ-VlastaNeural",
+        "name": "Vlasta",
+        "gender": "female",
+        "voiceName": "Microsoft Vlasta Online (Natural) - Czech (Czech)"
+      },
+      {
+        "voiceId": "cs-CZ-AntoninNeural",
+        "name": "Antonin",
+        "gender": "male",
+        "voiceName": "Microsoft Antonin Online (Natural) - Czech (Czech)"
+      }
+    ]
+  },
+  "cy-GB": {
+    "lang": "Welsh (United Kingdom)",
+    "voices": [
+      {
+        "voiceId": "cy-GB-NiaNeural",
+        "name": "Nia",
+        "gender": "female",
+        "voiceName": "Microsoft Nia Online (Natural) - Welsh (United Kingdom)"
+      },
+      {
+        "voiceId": "cy-GB-AledNeural",
+        "name": "Aled",
+        "gender": "male",
+        "voiceName": "Microsoft Aled Online (Natural) - Welsh (United Kingdom)"
+      }
+    ]
+  },
+  "da-DK": {
+    "lang": "Danish (Denmark)",
+    "voices": [
+      {
+        "voiceId": "da-DK-ChristelNeural",
+        "name": "Christel",
+        "gender": "female",
+        "voiceName": "Microsoft Christel Online (Natural) - Danish (Denmark)"
+      },
+      {
+        "voiceId": "da-DK-JeppeNeural",
+        "name": "Jeppe",
+        "gender": "male",
+        "voiceName": "Microsoft Jeppe Online (Natural) - Danish (Denmark)"
+      }
+    ]
+  },
+  "de-AT": {
+    "lang": "German (Austria)",
+    "voices": [
+      {
+        "voiceId": "de-AT-IngridNeural",
+        "name": "Ingrid",
+        "gender": "female",
+        "voiceName": "Microsoft Ingrid Online (Natural) - German (Austria)"
+      },
+      {
+        "voiceId": "de-AT-JonasNeural",
+        "name": "Jonas",
+        "gender": "male",
+        "voiceName": "Microsoft Jonas Online (Natural) - German (Austria)"
+      }
+    ]
+  },
+  "de-CH": {
+    "lang": "German (Switzerland)",
+    "voices": [
+      {
+        "voiceId": "de-CH-LeniNeural",
+        "name": "Leni",
+        "gender": "female",
+        "voiceName": "Microsoft Leni Online (Natural) - German (Switzerland)"
+      },
+      {
+        "voiceId": "de-CH-JanNeural",
+        "name": "Jan",
+        "gender": "male",
+        "voiceName": "Microsoft Jan Online (Natural) - German (Switzerland)"
+      }
+    ]
+  },
+  "de-DE": {
+    "lang": "German (Germany)",
+    "voices": [
+      {
+        "voiceId": "de-DE-KatjaNeural",
+        "name": "Katja",
+        "gender": "female",
+        "voiceName": "Microsoft Katja Online (Natural) - German (Germany)"
+      },
+      {
+        "voiceId": "de-DE-ConradNeural",
+        "name": "Conrad",
+        "gender": "male",
+        "voiceName": "Microsoft Conrad Online (Natural) - German (Germany)"
+      },
+      {
+        "voiceId": "de-DE-SeraphinaMultilingualNeural",
+        "name": "SeraphinaMultilingual",
+        "gender": "female",
+        "voiceName": "Microsoft SeraphinaMultilingual Online (Natural) - German (Germany)"
+      },
+      {
+        "voiceId": "de-DE-FlorianMultilingualNeural",
+        "name": "FlorianMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft FlorianMultilingual Online (Natural) - German (Germany)"
+      },
+      {
+        "voiceId": "de-DE-AmalaNeural",
+        "name": "Amala",
+        "gender": "female",
+        "voiceName": "Microsoft Amala Online (Natural) - German (Germany)"
+      },
+      {
+        "voiceId": "de-DE-BerndNeural",
+        "name": "Bernd",
+        "gender": "male"
+      },
+      {
+        "voiceId": "de-DE-ChristophNeural",
+        "name": "Christoph",
+        "gender": "male"
+      },
+      {
+        "voiceId": "de-DE-ElkeNeural",
+        "name": "Elke",
+        "gender": "female"
+      },
+      {
+        "voiceId": "de-DE-GiselaNeural",
+        "name": "Gisela",
+        "gender": "female"
+      },
+      {
+        "voiceId": "de-DE-KasperNeural",
+        "name": "Kasper",
+        "gender": "male"
+      },
+      {
+        "voiceId": "de-DE-KillianNeural",
+        "name": "Killian",
+        "gender": "male",
+        "voiceName": "Microsoft Killian Online (Natural) - German (Germany)"
+      },
+      {
+        "voiceId": "de-DE-KlarissaNeural",
+        "name": "Klarissa",
+        "gender": "female"
+      },
+      {
+        "voiceId": "de-DE-KlausNeural",
+        "name": "Klaus",
+        "gender": "male"
+      },
+      {
+        "voiceId": "de-DE-LouisaNeural",
+        "name": "Louisa",
+        "gender": "female"
+      },
+      {
+        "voiceId": "de-DE-MajaNeural",
+        "name": "Maja",
+        "gender": "female"
+      },
+      {
+        "voiceId": "de-DE-RalfNeural",
+        "name": "Ralf",
+        "gender": "male"
+      },
+      {
+        "voiceId": "de-DE-TanjaNeural",
+        "name": "Tanja",
+        "gender": "female"
+      },
+      {
+        "voiceId": "de-DE-Florian:DragonHDLatestNeural",
+        "name": "Florian:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "de-DE-Seraphina:DragonHDLatestNeural",
+        "name": "Seraphina:DragonHDLatest",
+        "gender": "female"
+      }
+    ]
+  },
+  "el-GR": {
+    "lang": "Greek (Greece)",
+    "voices": [
+      {
+        "voiceId": "el-GR-AthinaNeural",
+        "name": "Athina",
+        "gender": "female",
+        "voiceName": "Microsoft Athina Online (Natural) - Greek (Greece)"
+      },
+      {
+        "voiceId": "el-GR-NestorasNeural",
+        "name": "Nestoras",
+        "gender": "male",
+        "voiceName": "Microsoft Nestoras Online (Natural) - Greek (Greece)"
+      }
+    ]
+  },
+  "en-AU": {
+    "lang": "English (Australia)",
+    "voices": [
+      {
+        "voiceId": "en-AU-NatashaNeural",
+        "name": "Natasha",
+        "gender": "female",
+        "voiceName": "Microsoft Natasha Online (Natural) - English (Australia)"
+      },
+      {
+        "voiceId": "en-AU-WilliamNeural",
+        "name": "William",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-AU-WilliamMultilingualNeural",
+        "name": "WilliamMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft WilliamMultilingual Online (Natural) - English (Australia)"
+      },
+      {
+        "voiceId": "en-AU-AnnetteNeural",
+        "name": "Annette",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-AU-CarlyNeural",
+        "name": "Carly",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-AU-DarrenNeural",
+        "name": "Darren",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-AU-DuncanNeural",
+        "name": "Duncan",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-AU-ElsieNeural",
+        "name": "Elsie",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-AU-FreyaNeural",
+        "name": "Freya",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-AU-JoanneNeural",
+        "name": "Joanne",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-AU-KenNeural",
+        "name": "Ken",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-AU-KimNeural",
+        "name": "Kim",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-AU-NeilNeural",
+        "name": "Neil",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-AU-TimNeural",
+        "name": "Tim",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-AU-TinaNeural",
+        "name": "Tina",
+        "gender": "female"
+      }
+    ]
+  },
+  "en-CA": {
+    "lang": "English (Canada)",
+    "voices": [
+      {
+        "voiceId": "en-CA-ClaraNeural",
+        "name": "Clara",
+        "gender": "female",
+        "voiceName": "Microsoft Clara Online (Natural) - English (Canada)"
+      },
+      {
+        "voiceId": "en-CA-LiamNeural",
+        "name": "Liam",
+        "gender": "male",
+        "voiceName": "Microsoft Liam Online (Natural) - English (Canada)"
+      }
+    ]
+  },
+  "en-GB": {
+    "lang": "English (United Kingdom)",
+    "voices": [
+      {
+        "voiceId": "en-GB-SoniaNeural",
+        "name": "Sonia",
+        "gender": "female",
+        "voiceName": "Microsoft Sonia Online (Natural) - English (United Kingdom)"
+      },
+      {
+        "voiceId": "en-GB-RyanNeural",
+        "name": "Ryan",
+        "gender": "male",
+        "voiceName": "Microsoft Ryan Online (Natural) - English (United Kingdom)"
+      },
+      {
+        "voiceId": "en-GB-LibbyNeural",
+        "name": "Libby",
+        "gender": "female",
+        "voiceName": "Microsoft Libby Online (Natural) - English (United Kingdom)"
+      },
+      {
+        "voiceId": "en-GB-AdaMultilingualNeural",
+        "name": "AdaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-GB-OllieMultilingualNeural",
+        "name": "OllieMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-GB-AbbiNeural",
+        "name": "Abbi",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-GB-AlfieNeural",
+        "name": "Alfie",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-GB-BellaNeural",
+        "name": "Bella",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-GB-ElliotNeural",
+        "name": "Elliot",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-GB-EthanNeural",
+        "name": "Ethan",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-GB-HollieNeural",
+        "name": "Hollie",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-GB-MaisieNeural",
+        "name": "Maisie",
+        "gender": "female",
+        "voiceName": "Microsoft Maisie Online (Natural) - English (United Kingdom)"
+      },
+      {
+        "voiceId": "en-GB-NoahNeural",
+        "name": "Noah",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-GB-OliverNeural",
+        "name": "Oliver",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-GB-OliviaNeural",
+        "name": "Olivia",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-GB-ThomasNeural",
+        "name": "Thomas",
+        "gender": "male",
+        "voiceName": "Microsoft Thomas Online (Natural) - English (United Kingdom)"
+      }
+    ]
+  },
+  "en-HK": {
+    "lang": "English (Hong Kong SAR)",
+    "voices": [
+      {
+        "voiceId": "en-HK-YanNeural",
+        "name": "Yan",
+        "gender": "female",
+        "voiceName": "Microsoft Yan Online (Natural) - English (Hong Kong SAR)"
+      },
+      {
+        "voiceId": "en-HK-SamNeural",
+        "name": "Sam",
+        "gender": "male",
+        "voiceName": "Microsoft Sam Online (Natural) - English (Hongkong)"
+      }
+    ]
+  },
+  "en-IE": {
+    "lang": "English (Ireland)",
+    "voices": [
+      {
+        "voiceId": "en-IE-EmilyNeural",
+        "name": "Emily",
+        "gender": "female",
+        "voiceName": "Microsoft Emily Online (Natural) - English (Ireland)"
+      },
+      {
+        "voiceId": "en-IE-ConnorNeural",
+        "name": "Connor",
+        "gender": "male",
+        "voiceName": "Microsoft Connor Online (Natural) - English (Ireland)"
+      }
+    ]
+  },
+  "en-IN": {
+    "lang": "English (India)",
+    "voices": [
+      {
+        "voiceId": "en-IN-AartiIndicNeural",
+        "name": "AartiIndic",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-IN-ArjunIndicNeural",
+        "name": "ArjunIndic",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-IN-NeerjaIndicNeural",
+        "name": "NeerjaIndic",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-IN-PrabhatIndicNeural",
+        "name": "PrabhatIndic",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-IN-AaravNeural",
+        "name": "Aarav",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-IN-AashiNeural",
+        "name": "Aashi",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-IN-AartiNeural",
+        "name": "Aarti",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-IN-ArjunNeural",
+        "name": "Arjun",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-IN-AnanyaNeural",
+        "name": "Ananya",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-IN-KavyaNeural",
+        "name": "Kavya",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-IN-KunalNeural",
+        "name": "Kunal",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-IN-NeerjaNeural",
+        "name": "Neerja",
+        "gender": "female",
+        "voiceName": "Microsoft Neerja Online (Natural) - English (India)"
+      },
+      {
+        "voiceId": "en-IN-PrabhatNeural",
+        "name": "Prabhat",
+        "gender": "male",
+        "voiceName": "Microsoft Prabhat Online (Natural) - English (India)"
+      },
+      {
+        "voiceId": "en-IN-RehaanNeural",
+        "name": "Rehaan",
+        "gender": "male"
+      }
+    ]
+  },
+  "en-KE": {
+    "lang": "English (Kenya)",
+    "voices": [
+      {
+        "voiceId": "en-KE-AsiliaNeural",
+        "name": "Asilia",
+        "gender": "female",
+        "voiceName": "Microsoft Asilia Online (Natural) - English (Kenya)"
+      },
+      {
+        "voiceId": "en-KE-ChilembaNeural",
+        "name": "Chilemba",
+        "gender": "male",
+        "voiceName": "Microsoft Chilemba Online (Natural) - English (Kenya)"
+      }
+    ]
+  },
+  "en-NG": {
+    "lang": "English (Nigeria)",
+    "voices": [
+      {
+        "voiceId": "en-NG-EzinneNeural",
+        "name": "Ezinne",
+        "gender": "female",
+        "voiceName": "Microsoft Ezinne Online (Natural) - English (Nigeria)"
+      },
+      {
+        "voiceId": "en-NG-AbeoNeural",
+        "name": "Abeo",
+        "gender": "male",
+        "voiceName": "Microsoft Abeo Online (Natural) - English (Nigeria)"
+      }
+    ]
+  },
+  "en-NZ": {
+    "lang": "English (New Zealand)",
+    "voices": [
+      {
+        "voiceId": "en-NZ-MollyNeural",
+        "name": "Molly",
+        "gender": "female",
+        "voiceName": "Microsoft Molly Online (Natural) - English (New Zealand)"
+      },
+      {
+        "voiceId": "en-NZ-MitchellNeural",
+        "name": "Mitchell",
+        "gender": "male",
+        "voiceName": "Microsoft Mitchell Online (Natural) - English (New Zealand)"
+      }
+    ]
+  },
+  "en-PH": {
+    "lang": "English (Philippines)",
+    "voices": [
+      {
+        "voiceId": "en-PH-RosaNeural",
+        "name": "Rosa",
+        "gender": "female",
+        "voiceName": "Microsoft Rosa Online (Natural) - English (Philippines)"
+      },
+      {
+        "voiceId": "en-PH-JamesNeural",
+        "name": "James",
+        "gender": "male",
+        "voiceName": "Microsoft James Online (Natural) - English (Philippines)"
+      }
+    ]
+  },
+  "en-SG": {
+    "lang": "English (Singapore)",
+    "voices": [
+      {
+        "voiceId": "en-SG-LunaNeural",
+        "name": "Luna",
+        "gender": "female",
+        "voiceName": "Microsoft Luna Online (Natural) - English (Singapore)"
+      },
+      {
+        "voiceId": "en-SG-WayneNeural",
+        "name": "Wayne",
+        "gender": "male",
+        "voiceName": "Microsoft Wayne Online (Natural) - English (Singapore)"
+      }
+    ]
+  },
+  "en-TZ": {
+    "lang": "English (Tanzania)",
+    "voices": [
+      {
+        "voiceId": "en-TZ-ImaniNeural",
+        "name": "Imani",
+        "gender": "female",
+        "voiceName": "Microsoft Imani Online (Natural) - English (Tanzania)"
+      },
+      {
+        "voiceId": "en-TZ-ElimuNeural",
+        "name": "Elimu",
+        "gender": "male",
+        "voiceName": "Microsoft Elimu Online (Natural) - English (Tanzania)"
+      }
+    ]
+  },
+  "en-US": {
+    "lang": "English (United States)",
+    "voices": [
+      {
+        "voiceId": "en-US-AvaMultilingualNeural",
+        "name": "AvaMultilingual",
+        "gender": "female",
+        "voiceName": "Microsoft AvaMultilingual Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AndrewMultilingualNeural",
+        "name": "AndrewMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft AndrewMultilingual Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-EmmaMultilingualNeural",
+        "name": "EmmaMultilingual",
+        "gender": "female",
+        "voiceName": "Microsoft EmmaMultilingual Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AlloyTurboMultilingualNeural",
+        "name": "AlloyTurboMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-EchoTurboMultilingualNeural",
+        "name": "EchoTurboMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-FableTurboMultilingualNeural",
+        "name": "FableTurboMultilingual",
+        "gender": "neutral"
+      },
+      {
+        "voiceId": "en-US-OnyxTurboMultilingualNeural",
+        "name": "OnyxTurboMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-NovaTurboMultilingualNeural",
+        "name": "NovaTurboMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-ShimmerTurboMultilingualNeural",
+        "name": "ShimmerTurboMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-BrianMultilingualNeural",
+        "name": "BrianMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft BrianMultilingual Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AvaNeural",
+        "name": "Ava",
+        "gender": "female",
+        "voiceName": "Microsoft Ava Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AndrewNeural",
+        "name": "Andrew",
+        "gender": "male",
+        "voiceName": "Microsoft Andrew Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-EmmaNeural",
+        "name": "Emma",
+        "gender": "female",
+        "voiceName": "Microsoft Emma Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-BrianNeural",
+        "name": "Brian",
+        "gender": "male",
+        "voiceName": "Microsoft Brian Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-JennyNeural",
+        "name": "Jenny",
+        "gender": "female",
+        "voiceName": "Microsoft Jenny Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-GuyNeural",
+        "name": "Guy",
+        "gender": "male",
+        "voiceName": "Microsoft Guy Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AriaNeural",
+        "name": "Aria",
+        "gender": "female",
+        "voiceName": "Microsoft Aria Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-DavisNeural",
+        "name": "Davis",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-JaneNeural",
+        "name": "Jane",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-JasonNeural",
+        "name": "Jason",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-KaiNeural",
+        "name": "Kai",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-LunaNeural",
+        "name": "Luna",
+        "gender": "female",
+        "voiceName": "Microsoft Luna Online (Natural) - English (Singapore)"
+      },
+      {
+        "voiceId": "en-US-SaraNeural",
+        "name": "Sara",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-TonyNeural",
+        "name": "Tony",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-NancyNeural",
+        "name": "Nancy",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-CoraMultilingualNeural",
+        "name": "CoraMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-ChristopherMultilingualNeural",
+        "name": "ChristopherMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-BrandonMultilingualNeural",
+        "name": "BrandonMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-AmberNeural",
+        "name": "Amber",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-AnaNeural",
+        "name": "Ana",
+        "gender": "female",
+        "voiceName": "Microsoft Ana Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AshleyNeural",
+        "name": "Ashley",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-BrandonNeural",
+        "name": "Brandon",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-ChristopherNeural",
+        "name": "Christopher",
+        "gender": "male",
+        "voiceName": "Microsoft Christopher Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-CoraNeural",
+        "name": "Cora",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-ElizabethNeural",
+        "name": "Elizabeth",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-EricNeural",
+        "name": "Eric",
+        "gender": "male",
+        "voiceName": "Microsoft Eric Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-JacobNeural",
+        "name": "Jacob",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-JennyMultilingualNeural",
+        "name": "JennyMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-MichelleNeural",
+        "name": "Michelle",
+        "gender": "female",
+        "voiceName": "Microsoft Michelle Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-MonicaNeural",
+        "name": "Monica",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-RogerNeural",
+        "name": "Roger",
+        "gender": "male",
+        "voiceName": "Microsoft Roger Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-RyanMultilingualNeural",
+        "name": "RyanMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-SteffanMultilingualNeural",
+        "name": "SteffanMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-SteffanNeural",
+        "name": "Steffan",
+        "gender": "male",
+        "voiceName": "Microsoft Steffan Online (Natural) - English (United States)"
+      },
+      {
+        "voiceId": "en-US-AdamMultilingualNeural",
+        "name": "AdamMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-AIGenerate1Neural",
+        "name": "AIGenerate1",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-AIGenerate2Neural",
+        "name": "AIGenerate2",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-AmandaMultilingualNeural",
+        "name": "AmandaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-AshTurboMultilingualNeural",
+        "name": "AshTurboMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-BlueNeural",
+        "name": "Blue",
+        "gender": "neutral"
+      },
+      {
+        "voiceId": "en-US-DavisMultilingualNeural",
+        "name": "DavisMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-DerekMultilingualNeural",
+        "name": "DerekMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-DustinMultilingualNeural",
+        "name": "DustinMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-EvelynMultilingualNeural",
+        "name": "EvelynMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-LewisMultilingualNeural",
+        "name": "LewisMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-LolaMultilingualNeural",
+        "name": "LolaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-NancyMultilingualNeural",
+        "name": "NancyMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-PhoebeMultilingualNeural",
+        "name": "PhoebeMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-SamuelMultilingualNeural",
+        "name": "SamuelMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-SerenaMultilingualNeural",
+        "name": "SerenaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Adam:DragonHDLatestNeural",
+        "name": "Adam:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Andrew:DragonHDLatestNeural",
+        "name": "Andrew:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Andrew2:DragonHDLatestNeural",
+        "name": "Andrew2:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Ava:DragonHDLatestNeural",
+        "name": "Ava:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Brian:DragonHDLatestNeural",
+        "name": "Brian:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Davis:DragonHDLatestNeural",
+        "name": "Davis:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Emma:DragonHDLatestNeural",
+        "name": "Emma:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Emma2:DragonHDLatestNeural",
+        "name": "Emma2:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Steffan:DragonHDLatestNeural",
+        "name": "Steffan:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Alloy:DragonHDLatestNeural",
+        "name": "Alloy:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Andrew3:DragonHDLatestNeural",
+        "name": "Andrew3:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "en-US-Aria:DragonHDLatestNeural",
+        "name": "Aria:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Ava3:DragonHDLatestNeural",
+        "name": "Ava3:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Bree:DragonHDLatestNeural",
+        "name": "Bree:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Jane:DragonHDLatestNeural",
+        "name": "Jane:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Jenny:DragonHDLatestNeural",
+        "name": "Jenny:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-MultiTalker-Ava-Andrew:DragonHDLatestNeural",
+        "name": "Andrew:DragonHDLatest",
+        "gender": "neutral"
+      },
+      {
+        "voiceId": "en-US-MultiTalker-Ava-Steffan:DragonHDLatestNeural",
+        "name": "Steffan:DragonHDLatest",
+        "gender": "neutral"
+      },
+      {
+        "voiceId": "en-US-Nova:DragonHDLatestNeural",
+        "name": "Nova:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Phoebe:DragonHDLatestNeural",
+        "name": "Phoebe:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-Serena:DragonHDLatestNeural",
+        "name": "Serena:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "en-US-David",
+        "name": "David",
+        "gender": "male",
+        "voiceName": "Microsoft David - English (United States)"
+      },
+      {
+        "voiceId": "en-US-Mark",
+        "name": "Mark",
+        "gender": "male",
+        "voiceName": "Microsoft Mark - English (United States)"
+      },
+      {
+        "voiceId": "en-US-Zira",
+        "name": "Zira",
+        "gender": "female",
+        "voiceName": "Microsoft Zira - English (United States)"
+      }
+    ]
+  },
+  "en-ZA": {
+    "lang": "English (South Africa)",
+    "voices": [
+      {
+        "voiceId": "en-ZA-LeahNeural",
+        "name": "Leah",
+        "gender": "female",
+        "voiceName": "Microsoft Leah Online (Natural) - English (South Africa)"
+      },
+      {
+        "voiceId": "en-ZA-LukeNeural",
+        "name": "Luke",
+        "gender": "male",
+        "voiceName": "Microsoft Luke Online (Natural) - English (South Africa)"
+      }
+    ]
+  },
+  "es-AR": {
+    "lang": "Spanish (Argentina)",
+    "voices": [
+      {
+        "voiceId": "es-AR-ElenaNeural",
+        "name": "Elena",
+        "gender": "female",
+        "voiceName": "Microsoft Elena Online (Natural) - Spanish (Argentina)"
+      },
+      {
+        "voiceId": "es-AR-TomasNeural",
+        "name": "Tomas",
+        "gender": "male",
+        "voiceName": "Microsoft Tomas Online (Natural) - Spanish (Argentina)"
+      }
+    ]
+  },
+  "es-BO": {
+    "lang": "Spanish (Bolivia)",
+    "voices": [
+      {
+        "voiceId": "es-BO-SofiaNeural",
+        "name": "Sofia",
+        "gender": "female",
+        "voiceName": "Microsoft Sofia Online (Natural) - Spanish (Bolivia)"
+      },
+      {
+        "voiceId": "es-BO-MarceloNeural",
+        "name": "Marcelo",
+        "gender": "male",
+        "voiceName": "Microsoft Marcelo Online (Natural) - Spanish (Bolivia)"
+      }
+    ]
+  },
+  "es-CL": {
+    "lang": "Spanish (Chile)",
+    "voices": [
+      {
+        "voiceId": "es-CL-CatalinaNeural",
+        "name": "Catalina",
+        "gender": "female",
+        "voiceName": "Microsoft Catalina Online (Natural) - Spanish (Chile)"
+      },
+      {
+        "voiceId": "es-CL-LorenzoNeural",
+        "name": "Lorenzo",
+        "gender": "male",
+        "voiceName": "Microsoft Lorenzo Online (Natural) - Spanish (Chile)"
+      }
+    ]
+  },
+  "es-CO": {
+    "lang": "Spanish (Colombia)",
+    "voices": [
+      {
+        "voiceId": "es-CO-SalomeNeural",
+        "name": "Salome",
+        "gender": "female",
+        "voiceName": "Microsoft Salome Online (Natural) - Spanish (Colombia)"
+      },
+      {
+        "voiceId": "es-CO-GonzaloNeural",
+        "name": "Gonzalo",
+        "gender": "male",
+        "voiceName": "Microsoft Gonzalo Online (Natural) - Spanish (Colombia)"
+      }
+    ]
+  },
+  "es-CR": {
+    "lang": "Spanish (Costa Rica)",
+    "voices": [
+      {
+        "voiceId": "es-CR-MariaNeural",
+        "name": "Maria",
+        "gender": "female",
+        "voiceName": "Microsoft Maria Online (Natural) - Spanish (Costa Rica)"
+      },
+      {
+        "voiceId": "es-CR-JuanNeural",
+        "name": "Juan",
+        "gender": "male",
+        "voiceName": "Microsoft Juan Online (Natural) - Spanish (Costa Rica)"
+      }
+    ]
+  },
+  "es-CU": {
+    "lang": "Spanish (Cuba)",
+    "voices": [
+      {
+        "voiceId": "es-CU-BelkysNeural",
+        "name": "Belkys",
+        "gender": "female",
+        "voiceName": "Microsoft Belkys Online (Natural) - Spanish (Cuba)"
+      },
+      {
+        "voiceId": "es-CU-ManuelNeural",
+        "name": "Manuel",
+        "gender": "male",
+        "voiceName": "Microsoft Manuel Online (Natural) - Spanish (Cuba)"
+      }
+    ]
+  },
+  "es-DO": {
+    "lang": "Spanish (Dominican Republic)",
+    "voices": [
+      {
+        "voiceId": "es-DO-RamonaNeural",
+        "name": "Ramona",
+        "gender": "female",
+        "voiceName": "Microsoft Ramona Online (Natural) - Spanish (Dominican Republic)"
+      },
+      {
+        "voiceId": "es-DO-EmilioNeural",
+        "name": "Emilio",
+        "gender": "male",
+        "voiceName": "Microsoft Emilio Online (Natural) - Spanish (Dominican Republic)"
+      }
+    ]
+  },
+  "es-EC": {
+    "lang": "Spanish (Ecuador)",
+    "voices": [
+      {
+        "voiceId": "es-EC-AndreaNeural",
+        "name": "Andrea",
+        "gender": "female",
+        "voiceName": "Microsoft Andrea Online (Natural) - Spanish (Ecuador)"
+      },
+      {
+        "voiceId": "es-EC-LuisNeural",
+        "name": "Luis",
+        "gender": "male",
+        "voiceName": "Microsoft Luis Online (Natural) - Spanish (Ecuador)"
+      }
+    ]
+  },
+  "es-ES": {
+    "lang": "Spanish (Spain)",
+    "voices": [
+      {
+        "voiceId": "es-ES-ElviraNeural",
+        "name": "Elvira",
+        "gender": "female",
+        "voiceName": "Microsoft Elvira Online (Natural) - Spanish (Spain)"
+      },
+      {
+        "voiceId": "es-ES-AlvaroNeural",
+        "name": "Alvaro",
+        "gender": "male",
+        "voiceName": "Microsoft Alvaro Online (Natural) - Spanish (Spain)"
+      },
+      {
+        "voiceId": "es-ES-ArabellaMultilingualNeural",
+        "name": "ArabellaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-IsidoraMultilingualNeural",
+        "name": "IsidoraMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-TristanMultilingualNeural",
+        "name": "TristanMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-XimenaMultilingualNeural",
+        "name": "XimenaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-AbrilNeural",
+        "name": "Abril",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-ArnauNeural",
+        "name": "Arnau",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-DarioNeural",
+        "name": "Dario",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-EliasNeural",
+        "name": "Elias",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-EstrellaNeural",
+        "name": "Estrella",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-IreneNeural",
+        "name": "Irene",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-LaiaNeural",
+        "name": "Laia",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-LiaNeural",
+        "name": "Lia",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-NilNeural",
+        "name": "Nil",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-SaulNeural",
+        "name": "Saul",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-TeoNeural",
+        "name": "Teo",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-TrianaNeural",
+        "name": "Triana",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-VeraNeural",
+        "name": "Vera",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-ES-XimenaNeural",
+        "name": "Ximena",
+        "gender": "female",
+        "voiceName": "Microsoft Ximena Online (Natural) - Spanish (Colombia)"
+      },
+      {
+        "voiceId": "es-ES-Tristan:DragonHDLatestNeural",
+        "name": "Tristan:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-ES-Ximena:DragonHDLatestNeural",
+        "name": "Ximena:DragonHDLatest",
+        "gender": "female"
+      }
+    ]
+  },
+  "es-GQ": {
+    "lang": "Spanish (Equatorial Guinea)",
+    "voices": [
+      {
+        "voiceId": "es-GQ-TeresaNeural",
+        "name": "Teresa",
+        "gender": "female",
+        "voiceName": "Microsoft Teresa Online (Natural) - Spanish (Equatorial Guinea)"
+      },
+      {
+        "voiceId": "es-GQ-JavierNeural",
+        "name": "Javier",
+        "gender": "male",
+        "voiceName": "Microsoft Javier Online (Natural) - Spanish (Equatorial Guinea)"
+      }
+    ]
+  },
+  "es-GT": {
+    "lang": "Spanish (Guatemala)",
+    "voices": [
+      {
+        "voiceId": "es-GT-MartaNeural",
+        "name": "Marta",
+        "gender": "female",
+        "voiceName": "Microsoft Marta Online (Natural) - Spanish (Guatemala)"
+      },
+      {
+        "voiceId": "es-GT-AndresNeural",
+        "name": "Andres",
+        "gender": "male",
+        "voiceName": "Microsoft Andres Online (Natural) - Spanish (Guatemala)"
+      }
+    ]
+  },
+  "es-HN": {
+    "lang": "Spanish (Honduras)",
+    "voices": [
+      {
+        "voiceId": "es-HN-KarlaNeural",
+        "name": "Karla",
+        "gender": "female",
+        "voiceName": "Microsoft Karla Online (Natural) - Spanish (Honduras)"
+      },
+      {
+        "voiceId": "es-HN-CarlosNeural",
+        "name": "Carlos",
+        "gender": "male",
+        "voiceName": "Microsoft Carlos Online (Natural) - Spanish (Honduras)"
+      }
+    ]
+  },
+  "es-MX": {
+    "lang": "Spanish (Mexico)",
+    "voices": [
+      {
+        "voiceId": "es-MX-DaliaNeural",
+        "name": "Dalia",
+        "gender": "female",
+        "voiceName": "Microsoft Dalia Online (Natural) - Spanish (Mexico)"
+      },
+      {
+        "voiceId": "es-MX-JorgeNeural",
+        "name": "Jorge",
+        "gender": "male",
+        "voiceName": "Microsoft Jorge Online (Natural) - Spanish (Mexico)"
+      },
+      {
+        "voiceId": "es-MX-DaliaMultilingualNeural",
+        "name": "DaliaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-JorgeMultilingualNeural",
+        "name": "JorgeMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-MX-BeatrizNeural",
+        "name": "Beatriz",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-CandelaNeural",
+        "name": "Candela",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-CarlotaNeural",
+        "name": "Carlota",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-CecilioNeural",
+        "name": "Cecilio",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-MX-GerardoNeural",
+        "name": "Gerardo",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-MX-LarissaNeural",
+        "name": "Larissa",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-LibertoNeural",
+        "name": "Liberto",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-MX-LucianoNeural",
+        "name": "Luciano",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-MX-MarinaNeural",
+        "name": "Marina",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-NuriaNeural",
+        "name": "Nuria",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-PelayoNeural",
+        "name": "Pelayo",
+        "gender": "male"
+      },
+      {
+        "voiceId": "es-MX-RenataNeural",
+        "name": "Renata",
+        "gender": "female"
+      },
+      {
+        "voiceId": "es-MX-YagoNeural",
+        "name": "Yago",
+        "gender": "male"
+      }
+    ]
+  },
+  "es-NI": {
+    "lang": "Spanish (Nicaragua)",
+    "voices": [
+      {
+        "voiceId": "es-NI-YolandaNeural",
+        "name": "Yolanda",
+        "gender": "female",
+        "voiceName": "Microsoft Yolanda Online (Natural) - Spanish (Nicaragua)"
+      },
+      {
+        "voiceId": "es-NI-FedericoNeural",
+        "name": "Federico",
+        "gender": "male",
+        "voiceName": "Microsoft Federico Online (Natural) - Spanish (Nicaragua)"
+      }
+    ]
+  },
+  "es-PA": {
+    "lang": "Spanish (Panama)",
+    "voices": [
+      {
+        "voiceId": "es-PA-MargaritaNeural",
+        "name": "Margarita",
+        "gender": "female",
+        "voiceName": "Microsoft Margarita Online (Natural) - Spanish (Panama)"
+      },
+      {
+        "voiceId": "es-PA-RobertoNeural",
+        "name": "Roberto",
+        "gender": "male",
+        "voiceName": "Microsoft Roberto Online (Natural) - Spanish (Panama)"
+      }
+    ]
+  },
+  "es-PE": {
+    "lang": "Spanish (Peru)",
+    "voices": [
+      {
+        "voiceId": "es-PE-CamilaNeural",
+        "name": "Camila",
+        "gender": "female",
+        "voiceName": "Microsoft Camila Online (Natural) - Spanish (Peru)"
+      },
+      {
+        "voiceId": "es-PE-AlexNeural",
+        "name": "Alex",
+        "gender": "male",
+        "voiceName": "Microsoft Alex Online (Natural) - Spanish (Peru)"
+      }
+    ]
+  },
+  "es-PR": {
+    "lang": "Spanish (Puerto Rico)",
+    "voices": [
+      {
+        "voiceId": "es-PR-KarinaNeural",
+        "name": "Karina",
+        "gender": "female",
+        "voiceName": "Microsoft Karina Online (Natural) - Spanish (Puerto Rico)"
+      },
+      {
+        "voiceId": "es-PR-VictorNeural",
+        "name": "Victor",
+        "gender": "male",
+        "voiceName": "Microsoft Victor Online (Natural) - Spanish (Puerto Rico)"
+      }
+    ]
+  },
+  "es-PY": {
+    "lang": "Spanish (Paraguay)",
+    "voices": [
+      {
+        "voiceId": "es-PY-TaniaNeural",
+        "name": "Tania",
+        "gender": "female",
+        "voiceName": "Microsoft Tania Online (Natural) - Spanish (Paraguay)"
+      },
+      {
+        "voiceId": "es-PY-MarioNeural",
+        "name": "Mario",
+        "gender": "male",
+        "voiceName": "Microsoft Mario Online (Natural) - Spanish (Paraguay)"
+      }
+    ]
+  },
+  "es-SV": {
+    "lang": "Spanish (El Salvador)",
+    "voices": [
+      {
+        "voiceId": "es-SV-LorenaNeural",
+        "name": "Lorena",
+        "gender": "female",
+        "voiceName": "Microsoft Lorena Online (Natural) - Spanish (El Salvador)"
+      },
+      {
+        "voiceId": "es-SV-RodrigoNeural",
+        "name": "Rodrigo",
+        "gender": "male",
+        "voiceName": "Microsoft Rodrigo Online (Natural) - Spanish (El Salvador)"
+      }
+    ]
+  },
+  "es-US": {
+    "lang": "Spanish (United States)",
+    "voices": [
+      {
+        "voiceId": "es-US-PalomaNeural",
+        "name": "Paloma",
+        "gender": "female",
+        "voiceName": "Microsoft Paloma Online (Natural) - Spanish (United States)"
+      },
+      {
+        "voiceId": "es-US-AlonsoNeural",
+        "name": "Alonso",
+        "gender": "male",
+        "voiceName": "Microsoft Alonso Online (Natural) - Spanish (United States)"
+      }
+    ]
+  },
+  "es-UY": {
+    "lang": "Spanish (Uruguay)",
+    "voices": [
+      {
+        "voiceId": "es-UY-ValentinaNeural",
+        "name": "Valentina",
+        "gender": "female",
+        "voiceName": "Microsoft Valentina Online (Natural) - Spanish (Uruguay)"
+      },
+      {
+        "voiceId": "es-UY-MateoNeural",
+        "name": "Mateo",
+        "gender": "male",
+        "voiceName": "Microsoft Mateo Online (Natural) - Spanish (Uruguay)"
+      }
+    ]
+  },
+  "es-VE": {
+    "lang": "Spanish (Venezuela)",
+    "voices": [
+      {
+        "voiceId": "es-VE-PaolaNeural",
+        "name": "Paola",
+        "gender": "female",
+        "voiceName": "Microsoft Paola Online (Natural) - Spanish (Venezuela)"
+      },
+      {
+        "voiceId": "es-VE-SebastianNeural",
+        "name": "Sebastian",
+        "gender": "male",
+        "voiceName": "Microsoft Sebastian Online (Natural) - Spanish (Venezuela)"
+      }
+    ]
+  },
+  "et-EE": {
+    "lang": "Estonian (Estonia)",
+    "voices": [
+      {
+        "voiceId": "et-EE-AnuNeural",
+        "name": "Anu",
+        "gender": "female",
+        "voiceName": "Microsoft Anu Online (Natural) - Estonian (Estonia)"
+      },
+      {
+        "voiceId": "et-EE-KertNeural",
+        "name": "Kert",
+        "gender": "male",
+        "voiceName": "Microsoft Kert Online (Natural) - Estonian (Estonia)"
+      }
+    ]
+  },
+  "eu-ES": {
+    "lang": "Basque",
+    "voices": [
+      {
+        "voiceId": "eu-ES-AinhoaNeural",
+        "name": "Ainhoa",
+        "gender": "female"
+      },
+      {
+        "voiceId": "eu-ES-AnderNeural",
+        "name": "Ander",
+        "gender": "male"
+      }
+    ]
+  },
+  "fa-IR": {
+    "lang": "Persian (Iran)",
+    "voices": [
+      {
+        "voiceId": "fa-IR-DilaraNeural",
+        "name": "Dilara",
+        "gender": "female",
+        "voiceName": "Microsoft Dilara Online (Natural) - Persian (Iran)"
+      },
+      {
+        "voiceId": "fa-IR-FaridNeural",
+        "name": "Farid",
+        "gender": "male",
+        "voiceName": "Microsoft Farid Online (Natural) - Persian (Iran)"
+      }
+    ]
+  },
+  "fi-FI": {
+    "lang": "Finnish (Finland)",
+    "voices": [
+      {
+        "voiceId": "fi-FI-SelmaNeural",
+        "name": "Selma",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fi-FI-HarriNeural",
+        "name": "Harri",
+        "gender": "male",
+        "voiceName": "Microsoft Harri Online (Natural) - Finnish (Finland)"
+      },
+      {
+        "voiceId": "fi-FI-NooraNeural",
+        "name": "Noora",
+        "gender": "female",
+        "voiceName": "Microsoft Noora Online (Natural) - Finnish (Finland)"
+      }
+    ]
+  },
+  "fil-PH": {
+    "lang": "Filipino (Philippines)",
+    "voices": [
+      {
+        "voiceId": "fil-PH-BlessicaNeural",
+        "name": "Blessica",
+        "gender": "female",
+        "voiceName": "Microsoft Blessica Online (Natural) - Filipino (Philippines)"
+      },
+      {
+        "voiceId": "fil-PH-AngeloNeural",
+        "name": "Angelo",
+        "gender": "male",
+        "voiceName": "Microsoft Angelo Online (Natural) - Filipino (Philippines)"
+      }
+    ]
+  },
+  "fr-BE": {
+    "lang": "French (Belgium)",
+    "voices": [
+      {
+        "voiceId": "fr-BE-CharlineNeural",
+        "name": "Charline",
+        "gender": "female",
+        "voiceName": "Microsoft Charline Online (Natural) - French (Belgium)"
+      },
+      {
+        "voiceId": "fr-BE-GerardNeural",
+        "name": "Gerard",
+        "gender": "male",
+        "voiceName": "Microsoft Gerard Online (Natural) - French (Belgium)"
+      }
+    ]
+  },
+  "fr-CA": {
+    "lang": "French (Canada)",
+    "voices": [
+      {
+        "voiceId": "fr-CA-SylvieNeural",
+        "name": "Sylvie",
+        "gender": "female",
+        "voiceName": "Microsoft Sylvie Online (Natural) - French (Canada)"
+      },
+      {
+        "voiceId": "fr-CA-JeanNeural",
+        "name": "Jean",
+        "gender": "male",
+        "voiceName": "Microsoft Jean Online (Natural) - French (Canada)"
+      },
+      {
+        "voiceId": "fr-CA-AntoineNeural",
+        "name": "Antoine",
+        "gender": "male",
+        "voiceName": "Microsoft Antoine Online (Natural) - French (Canada)"
+      },
+      {
+        "voiceId": "fr-CA-ThierryNeural",
+        "name": "Thierry",
+        "gender": "male",
+        "voiceName": "Microsoft Thierry Online (Natural) - French (Canada)"
+      }
+    ]
+  },
+  "fr-CH": {
+    "lang": "French (Switzerland)",
+    "voices": [
+      {
+        "voiceId": "fr-CH-ArianeNeural",
+        "name": "Ariane",
+        "gender": "female",
+        "voiceName": "Microsoft Ariane Online (Natural) - French (Switzerland)"
+      },
+      {
+        "voiceId": "fr-CH-FabriceNeural",
+        "name": "Fabrice",
+        "gender": "male",
+        "voiceName": "Microsoft Fabrice Online (Natural) - French (Switzerland)"
+      }
+    ]
+  },
+  "fr-FR": {
+    "lang": "French (France)",
+    "voices": [
+      {
+        "voiceId": "fr-FR-DeniseNeural",
+        "name": "Denise",
+        "gender": "female",
+        "voiceName": "Microsoft Denise Online (Natural) - French (France)"
+      },
+      {
+        "voiceId": "fr-FR-HenriNeural",
+        "name": "Henri",
+        "gender": "male",
+        "voiceName": "Microsoft Henri Online (Natural) - French (France)"
+      },
+      {
+        "voiceId": "fr-FR-VivienneMultilingualNeural",
+        "name": "VivienneMultilingual",
+        "gender": "female",
+        "voiceName": "Microsoft VivienneMultilingual Online (Natural) - French (France)"
+      },
+      {
+        "voiceId": "fr-FR-RemyMultilingualNeural",
+        "name": "RemyMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft RemyMultilingual Online (Natural) - French (France)"
+      },
+      {
+        "voiceId": "fr-FR-LucienMultilingualNeural",
+        "name": "LucienMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-AlainNeural",
+        "name": "Alain",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-BrigitteNeural",
+        "name": "Brigitte",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fr-FR-CelesteNeural",
+        "name": "Celeste",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fr-FR-ClaudeNeural",
+        "name": "Claude",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-CoralieNeural",
+        "name": "Coralie",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fr-FR-EloiseNeural",
+        "name": "Eloise",
+        "gender": "female",
+        "voiceName": "Microsoft Eloise Online (Natural) - French (France)"
+      },
+      {
+        "voiceId": "fr-FR-JacquelineNeural",
+        "name": "Jacqueline",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fr-FR-JeromeNeural",
+        "name": "Jerome",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-JosephineNeural",
+        "name": "Josephine",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fr-FR-MauriceNeural",
+        "name": "Maurice",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-YvesNeural",
+        "name": "Yves",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-YvetteNeural",
+        "name": "Yvette",
+        "gender": "female"
+      },
+      {
+        "voiceId": "fr-FR-Remy:DragonHDLatestNeural",
+        "name": "Remy:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "fr-FR-Vivienne:DragonHDLatestNeural",
+        "name": "Vivienne:DragonHDLatest",
+        "gender": "female"
+      }
+    ]
+  },
+  "ga-IE": {
+    "lang": "Irish (Ireland)",
+    "voices": [
+      {
+        "voiceId": "ga-IE-OrlaNeural",
+        "name": "Orla",
+        "gender": "female",
+        "voiceName": "Microsoft Orla Online (Natural) - Irish (Ireland)"
+      },
+      {
+        "voiceId": "ga-IE-ColmNeural",
+        "name": "Colm",
+        "gender": "male",
+        "voiceName": "Microsoft Colm Online (Natural) - Irish (Ireland)"
+      }
+    ]
+  },
+  "gl-ES": {
+    "lang": "Galician",
+    "voices": [
+      {
+        "voiceId": "gl-ES-SabelaNeural",
+        "name": "Sabela",
+        "gender": "female",
+        "voiceName": "Microsoft Sabela Online (Natural) - Galician"
+      },
+      {
+        "voiceId": "gl-ES-RoiNeural",
+        "name": "Roi",
+        "gender": "male",
+        "voiceName": "Microsoft Roi Online (Natural) - Galician"
+      }
+    ]
+  },
+  "gu-IN": {
+    "lang": "Gujarati (India)",
+    "voices": [
+      {
+        "voiceId": "gu-IN-DhwaniNeural",
+        "name": "Dhwani",
+        "gender": "female",
+        "voiceName": "Microsoft Dhwani Online (Natural) - Gujarati (India)"
+      },
+      {
+        "voiceId": "gu-IN-NiranjanNeural",
+        "name": "Niranjan",
+        "gender": "male",
+        "voiceName": "Microsoft Niranjan Online (Natural) - Gujarati (India)"
+      }
+    ]
+  },
+  "he-IL": {
+    "lang": "Hebrew (Israel)",
+    "voices": [
+      {
+        "voiceId": "he-IL-HilaNeural",
+        "name": "Hila",
+        "gender": "female",
+        "voiceName": "Microsoft Hila Online (Natural) - Hebrew (Israel)"
+      },
+      {
+        "voiceId": "he-IL-AvriNeural",
+        "name": "Avri",
+        "gender": "male",
+        "voiceName": "Microsoft Avri Online (Natural) - Hebrew (Israel)"
+      }
+    ]
+  },
+  "hi-IN": {
+    "lang": "Hindi (India)",
+    "voices": [
+      {
+        "voiceId": "hi-IN-AaravNeural",
+        "name": "Aarav",
+        "gender": "male"
+      },
+      {
+        "voiceId": "hi-IN-AnanyaNeural",
+        "name": "Ananya",
+        "gender": "female"
+      },
+      {
+        "voiceId": "hi-IN-AartiNeural",
+        "name": "Aarti",
+        "gender": "female"
+      },
+      {
+        "voiceId": "hi-IN-ArjunNeural",
+        "name": "Arjun",
+        "gender": "male"
+      },
+      {
+        "voiceId": "hi-IN-KavyaNeural",
+        "name": "Kavya",
+        "gender": "female"
+      },
+      {
+        "voiceId": "hi-IN-KunalNeural",
+        "name": "Kunal",
+        "gender": "male"
+      },
+      {
+        "voiceId": "hi-IN-RehaanNeural",
+        "name": "Rehaan",
+        "gender": "male"
+      },
+      {
+        "voiceId": "hi-IN-SwaraNeural",
+        "name": "Swara",
+        "gender": "female",
+        "voiceName": "Microsoft Swara Online (Natural) - Hindi (India)"
+      },
+      {
+        "voiceId": "hi-IN-MadhurNeural",
+        "name": "Madhur",
+        "gender": "male",
+        "voiceName": "Microsoft Madhur Online (Natural) - Hindi (India)"
+      }
+    ]
+  },
+  "hr-HR": {
+    "lang": "Croatian (Croatia)",
+    "voices": [
+      {
+        "voiceId": "hr-HR-GabrijelaNeural",
+        "name": "Gabrijela",
+        "gender": "female",
+        "voiceName": "Microsoft Gabrijela Online (Natural) - Croatian (Croatia)"
+      },
+      {
+        "voiceId": "hr-HR-SreckoNeural",
+        "name": "Srecko",
+        "gender": "male",
+        "voiceName": "Microsoft Srecko Online (Natural) - Croatian (Croatia)"
+      }
+    ]
+  },
+  "hu-HU": {
+    "lang": "Hungarian (Hungary)",
+    "voices": [
+      {
+        "voiceId": "hu-HU-NoemiNeural",
+        "name": "Noemi",
+        "gender": "female",
+        "voiceName": "Microsoft Noemi Online (Natural) - Hungarian (Hungary)"
+      },
+      {
+        "voiceId": "hu-HU-TamasNeural",
+        "name": "Tamas",
+        "gender": "male",
+        "voiceName": "Microsoft Tamas Online (Natural) - Hungarian (Hungary)"
+      }
+    ]
+  },
+  "hy-AM": {
+    "lang": "Armenian (Armenia)",
+    "voices": [
+      {
+        "voiceId": "hy-AM-AnahitNeural",
+        "name": "Anahit",
+        "gender": "female"
+      },
+      {
+        "voiceId": "hy-AM-HaykNeural",
+        "name": "Hayk",
+        "gender": "male"
+      }
+    ]
+  },
+  "id-ID": {
+    "lang": "Indonesian (Indonesia)",
+    "voices": [
+      {
+        "voiceId": "id-ID-GadisNeural",
+        "name": "Gadis",
+        "gender": "female",
+        "voiceName": "Microsoft Gadis Online (Natural) - Indonesian (Indonesia)"
+      },
+      {
+        "voiceId": "id-ID-ArdiNeural",
+        "name": "Ardi",
+        "gender": "male",
+        "voiceName": "Microsoft Ardi Online (Natural) - Indonesian (Indonesia)"
+      }
+    ]
+  },
+  "is-IS": {
+    "lang": "Icelandic (Iceland)",
+    "voices": [
+      {
+        "voiceId": "is-IS-GudrunNeural",
+        "name": "Gudrun",
+        "gender": "female",
+        "voiceName": "Microsoft Gudrun Online (Natural) - Icelandic (Iceland)"
+      },
+      {
+        "voiceId": "is-IS-GunnarNeural",
+        "name": "Gunnar",
+        "gender": "male",
+        "voiceName": "Microsoft Gunnar Online (Natural) - Icelandic (Iceland)"
+      }
+    ]
+  },
+  "it-IT": {
+    "lang": "Italian (Italy)",
+    "voices": [
+      {
+        "voiceId": "it-IT-ElsaNeural",
+        "name": "Elsa",
+        "gender": "female",
+        "voiceName": "Microsoft Elsa Online (Natural) - Italian (Italy)"
+      },
+      {
+        "voiceId": "it-IT-IsabellaNeural",
+        "name": "Isabella",
+        "gender": "female",
+        "voiceName": "Microsoft Isabella Online (Natural) - Italian (Italy)"
+      },
+      {
+        "voiceId": "it-IT-DiegoNeural",
+        "name": "Diego",
+        "gender": "male",
+        "voiceName": "Microsoft Diego Online (Natural) - Italian (Italy)"
+      },
+      {
+        "voiceId": "it-IT-AlessioMultilingualNeural",
+        "name": "AlessioMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-IsabellaMultilingualNeural",
+        "name": "IsabellaMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-GiuseppeMultilingualNeural",
+        "name": "GiuseppeMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft GiuseppeMultilingual Online (Natural) - Italian (Italy)"
+      },
+      {
+        "voiceId": "it-IT-MarcelloMultilingualNeural",
+        "name": "MarcelloMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-BenignoNeural",
+        "name": "Benigno",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-CalimeroNeural",
+        "name": "Calimero",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-CataldoNeural",
+        "name": "Cataldo",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-FabiolaNeural",
+        "name": "Fabiola",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-FiammaNeural",
+        "name": "Fiamma",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-GianniNeural",
+        "name": "Gianni",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-GiuseppeNeural",
+        "name": "Giuseppe",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-ImeldaNeural",
+        "name": "Imelda",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-IrmaNeural",
+        "name": "Irma",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-LisandroNeural",
+        "name": "Lisandro",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-PalmiraNeural",
+        "name": "Palmira",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-PierinaNeural",
+        "name": "Pierina",
+        "gender": "female"
+      },
+      {
+        "voiceId": "it-IT-RinaldoNeural",
+        "name": "Rinaldo",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-Alessio:DragonHDLatestNeural",
+        "name": "Alessio:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "it-IT-Isabella:DragonHDLatestNeural",
+        "name": "Isabella:DragonHDLatest",
+        "gender": "female"
+      }
+    ]
+  },
+  "iu-CANS-CA": {
+    "lang": "Inuktitut (Syllabics, Canada)",
+    "voices": [
+      {
+        "voiceId": "iu-Cans-CA-SiqiniqNeural",
+        "name": "Siqiniq",
+        "gender": "female",
+        "voiceName": "Microsoft Siqiniq Online (Natural) - Inuktitut (Syllabics, Canada)"
+      },
+      {
+        "voiceId": "iu-Cans-CA-TaqqiqNeural",
+        "name": "Taqqiq",
+        "gender": "male",
+        "voiceName": "Microsoft Taqqiq Online (Natural) - Inuktitut (Syllabics, Canada)"
+      }
+    ]
+  },
+  "iu-LATN-CA": {
+    "lang": "Inuktitut (Latin, Canada)",
+    "voices": [
+      {
+        "voiceId": "iu-Latn-CA-SiqiniqNeural",
+        "name": "Siqiniq",
+        "gender": "female",
+        "voiceName": "Microsoft Siqiniq Online (Natural) - Inuktitut (Syllabics, Canada)"
+      },
+      {
+        "voiceId": "iu-Latn-CA-TaqqiqNeural",
+        "name": "Taqqiq",
+        "gender": "male",
+        "voiceName": "Microsoft Taqqiq Online (Natural) - Inuktitut (Syllabics, Canada)"
+      }
+    ]
+  },
+  "ja-JP": {
+    "lang": "Japanese (Japan)",
+    "voices": [
+      {
+        "voiceId": "ja-JP-NanamiNeural",
+        "name": "Nanami",
+        "gender": "female",
+        "voiceName": "Microsoft Nanami Online (Natural) - Japanese (Japan)"
+      },
+      {
+        "voiceId": "ja-JP-KeitaNeural",
+        "name": "Keita",
+        "gender": "male",
+        "voiceName": "Microsoft Keita Online (Natural) - Japanese (Japan)"
+      },
+      {
+        "voiceId": "ja-JP-AoiNeural",
+        "name": "Aoi",
+        "gender": "female"
+      },
+      {
+        "voiceId": "ja-JP-DaichiNeural",
+        "name": "Daichi",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ja-JP-MayuNeural",
+        "name": "Mayu",
+        "gender": "female"
+      },
+      {
+        "voiceId": "ja-JP-NaokiNeural",
+        "name": "Naoki",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ja-JP-ShioriNeural",
+        "name": "Shiori",
+        "gender": "female"
+      },
+      {
+        "voiceId": "ja-JP-MasaruMultilingualNeural",
+        "name": "MasaruMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ja-JP-Masaru:DragonHDLatestNeural",
+        "name": "Masaru:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ja-JP-Nanami:DragonHDLatestNeural",
+        "name": "Nanami:DragonHDLatest",
+        "gender": "female"
+      }
+    ]
+  },
+  "jv-ID": {
+    "lang": "Javanese (Latin, Indonesia)",
+    "voices": [
+      {
+        "voiceId": "jv-ID-SitiNeural",
+        "name": "Siti",
+        "gender": "female",
+        "voiceName": "Microsoft Siti Online (Natural) - Javanese (Indonesia)"
+      },
+      {
+        "voiceId": "jv-ID-DimasNeural",
+        "name": "Dimas",
+        "gender": "male",
+        "voiceName": "Microsoft Dimas Online (Natural) - Javanese (Indonesia)"
+      }
+    ]
+  },
+  "ka-GE": {
+    "lang": "Georgian (Georgia)",
+    "voices": [
+      {
+        "voiceId": "ka-GE-EkaNeural",
+        "name": "Eka",
+        "gender": "female",
+        "voiceName": "Microsoft Eka Online (Natural) - Georgian (Georgia)"
+      },
+      {
+        "voiceId": "ka-GE-GiorgiNeural",
+        "name": "Giorgi",
+        "gender": "male",
+        "voiceName": "Microsoft Giorgi Online (Natural) - Georgian (Georgia)"
+      }
+    ]
+  },
+  "kk-KZ": {
+    "lang": "Kazakh (Kazakhstan)",
+    "voices": [
+      {
+        "voiceId": "kk-KZ-AigulNeural",
+        "name": "Aigul",
+        "gender": "female",
+        "voiceName": "Microsoft Aigul Online (Natural) - Kazakh (Kazakhstan)"
+      },
+      {
+        "voiceId": "kk-KZ-DauletNeural",
+        "name": "Daulet",
+        "gender": "male",
+        "voiceName": "Microsoft Daulet Online (Natural) - Kazakh (Kazakhstan)"
+      }
+    ]
+  },
+  "km-KH": {
+    "lang": "Khmer (Cambodia)",
+    "voices": [
+      {
+        "voiceId": "km-KH-SreymomNeural",
+        "name": "Sreymom",
+        "gender": "female",
+        "voiceName": "Microsoft Sreymom Online (Natural) - Khmer (Cambodia)"
+      },
+      {
+        "voiceId": "km-KH-PisethNeural",
+        "name": "Piseth",
+        "gender": "male",
+        "voiceName": "Microsoft Piseth Online (Natural) - Khmer (Cambodia)"
+      }
+    ]
+  },
+  "kn-IN": {
+    "lang": "Kannada (India)",
+    "voices": [
+      {
+        "voiceId": "kn-IN-SapnaNeural",
+        "name": "Sapna",
+        "gender": "female",
+        "voiceName": "Microsoft Sapna Online (Natural) - Kannada (India)"
+      },
+      {
+        "voiceId": "kn-IN-GaganNeural",
+        "name": "Gagan",
+        "gender": "male",
+        "voiceName": "Microsoft Gagan Online (Natural) - Kannada (India)"
+      }
+    ]
+  },
+  "ko-KR": {
+    "lang": "Korean (Korea)",
+    "voices": [
+      {
+        "voiceId": "ko-KR-SunHiNeural",
+        "name": "SunHi",
+        "gender": "female",
+        "voiceName": "Microsoft SunHi Online (Natural) - Korean (Korea)"
+      },
+      {
+        "voiceId": "ko-KR-InJoonNeural",
+        "name": "InJoon",
+        "gender": "male",
+        "voiceName": "Microsoft InJoon Online (Natural) - Korean (Korea)"
+      },
+      {
+        "voiceId": "ko-KR-HyunsuMultilingualNeural",
+        "name": "HyunsuMultilingual",
+        "gender": "male",
+        "voiceName": "Microsoft HyunsuMultilingual Online (Natural) - Korean (Korea)"
+      },
+      {
+        "voiceId": "ko-KR-BongJinNeural",
+        "name": "BongJin",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ko-KR-GookMinNeural",
+        "name": "GookMin",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ko-KR-HyunsuNeural",
+        "name": "Hyunsu",
+        "gender": "male"
+      },
+      {
+        "voiceId": "ko-KR-JiMinNeural",
+        "name": "JiMin",
+        "gender": "female"
+      },
+      {
+        "voiceId": "ko-KR-SeoHyeonNeural",
+        "name": "SeoHyeon",
+        "gender": "female"
+      },
+      {
+        "voiceId": "ko-KR-SoonBokNeural",
+        "name": "SoonBok",
+        "gender": "female"
+      },
+      {
+        "voiceId": "ko-KR-YuJinNeural",
+        "name": "YuJin",
+        "gender": "female"
+      }
+    ]
+  },
+  "lo-LA": {
+    "lang": "Lao (Laos)",
+    "voices": [
+      {
+        "voiceId": "lo-LA-KeomanyNeural",
+        "name": "Keomany",
+        "gender": "female",
+        "voiceName": "Microsoft Keomany Online (Natural) - Lao (Laos)"
+      },
+      {
+        "voiceId": "lo-LA-ChanthavongNeural",
+        "name": "Chanthavong",
+        "gender": "male",
+        "voiceName": "Microsoft Chanthavong Online (Natural) - Lao (Laos)"
+      }
+    ]
+  },
+  "lt-LT": {
+    "lang": "Lithuanian (Lithuania)",
+    "voices": [
+      {
+        "voiceId": "lt-LT-OnaNeural",
+        "name": "Ona",
+        "gender": "female",
+        "voiceName": "Microsoft Ona Online (Natural) - Lithuanian (Lithuania)"
+      },
+      {
+        "voiceId": "lt-LT-LeonasNeural",
+        "name": "Leonas",
+        "gender": "male",
+        "voiceName": "Microsoft Leonas Online (Natural) - Lithuanian (Lithuania)"
+      }
+    ]
+  },
+  "lv-LV": {
+    "lang": "Latvian (Latvia)",
+    "voices": [
+      {
+        "voiceId": "lv-LV-EveritaNeural",
+        "name": "Everita",
+        "gender": "female",
+        "voiceName": "Microsoft Everita Online (Natural) - Latvian (Latvia)"
+      },
+      {
+        "voiceId": "lv-LV-NilsNeural",
+        "name": "Nils",
+        "gender": "male",
+        "voiceName": "Microsoft Nils Online (Natural) - Latvian (Latvia)"
+      }
+    ]
+  },
+  "mk-MK": {
+    "lang": "Macedonian (North Macedonia)",
+    "voices": [
+      {
+        "voiceId": "mk-MK-MarijaNeural",
+        "name": "Marija",
+        "gender": "female",
+        "voiceName": "Microsoft Marija Online (Natural) - Macedonian (North Macedonia)"
+      },
+      {
+        "voiceId": "mk-MK-AleksandarNeural",
+        "name": "Aleksandar",
+        "gender": "male",
+        "voiceName": "Microsoft Aleksandar Online (Natural) - Macedonian (North Macedonia)"
+      }
+    ]
+  },
+  "ml-IN": {
+    "lang": "Malayalam (India)",
+    "voices": [
+      {
+        "voiceId": "ml-IN-SobhanaNeural",
+        "name": "Sobhana",
+        "gender": "female",
+        "voiceName": "Microsoft Sobhana Online (Natural) - Malayalam (India)"
+      },
+      {
+        "voiceId": "ml-IN-MidhunNeural",
+        "name": "Midhun",
+        "gender": "male",
+        "voiceName": "Microsoft Midhun Online (Natural) - Malayalam (India)"
+      }
+    ]
+  },
+  "mn-MN": {
+    "lang": "Mongolian (Mongolia)",
+    "voices": [
+      {
+        "voiceId": "mn-MN-YesuiNeural",
+        "name": "Yesui",
+        "gender": "female",
+        "voiceName": "Microsoft Yesui Online (Natural) - Mongolian (Mongolia)"
+      },
+      {
+        "voiceId": "mn-MN-BataaNeural",
+        "name": "Bataa",
+        "gender": "male",
+        "voiceName": "Microsoft Bataa Online (Natural) - Mongolian (Mongolia)"
+      }
+    ]
+  },
+  "mr-IN": {
+    "lang": "Marathi (India)",
+    "voices": [
+      {
+        "voiceId": "mr-IN-AarohiNeural",
+        "name": "Aarohi",
+        "gender": "female",
+        "voiceName": "Microsoft Aarohi Online (Natural) - Marathi (India)"
+      },
+      {
+        "voiceId": "mr-IN-ManoharNeural",
+        "name": "Manohar",
+        "gender": "male",
+        "voiceName": "Microsoft Manohar Online (Natural) - Marathi (India)"
+      }
+    ]
+  },
+  "ms-MY": {
+    "lang": "Malay (Malaysia)",
+    "voices": [
+      {
+        "voiceId": "ms-MY-YasminNeural",
+        "name": "Yasmin",
+        "gender": "female",
+        "voiceName": "Microsoft Yasmin Online (Natural) - Malay (Malaysia)"
+      },
+      {
+        "voiceId": "ms-MY-OsmanNeural",
+        "name": "Osman",
+        "gender": "male",
+        "voiceName": "Microsoft Osman Online (Natural) - Malay (Malaysia)"
+      }
+    ]
+  },
+  "mt-MT": {
+    "lang": "Maltese (Malta)",
+    "voices": [
+      {
+        "voiceId": "mt-MT-GraceNeural",
+        "name": "Grace",
+        "gender": "female",
+        "voiceName": "Microsoft Grace Online (Natural) - Maltese (Malta)"
+      },
+      {
+        "voiceId": "mt-MT-JosephNeural",
+        "name": "Joseph",
+        "gender": "male",
+        "voiceName": "Microsoft Joseph Online (Natural) - Maltese (Malta)"
+      }
+    ]
+  },
+  "my-MM": {
+    "lang": "Burmese (Myanmar)",
+    "voices": [
+      {
+        "voiceId": "my-MM-NilarNeural",
+        "name": "Nilar",
+        "gender": "female",
+        "voiceName": "Microsoft Nilar Online (Natural) - Burmese (Myanmar)"
+      },
+      {
+        "voiceId": "my-MM-ThihaNeural",
+        "name": "Thiha",
+        "gender": "male",
+        "voiceName": "Microsoft Thiha Online (Natural) - Burmese (Myanmar)"
+      }
+    ]
+  },
+  "nb-NO": {
+    "lang": "Norwegian Bokmål (Norway)",
+    "voices": [
+      {
+        "voiceId": "nb-NO-PernilleNeural",
+        "name": "Pernille",
+        "gender": "female",
+        "voiceName": "Microsoft Pernille Online (Natural) - Norwegian (Bokmål, Norway)"
+      },
+      {
+        "voiceId": "nb-NO-FinnNeural",
+        "name": "Finn",
+        "gender": "male",
+        "voiceName": "Microsoft Finn Online (Natural) - Norwegian (Bokmål Norway)"
+      },
+      {
+        "voiceId": "nb-NO-IselinNeural",
+        "name": "Iselin",
+        "gender": "female"
+      }
+    ]
+  },
+  "ne-NP": {
+    "lang": "Nepali (Nepal)",
+    "voices": [
+      {
+        "voiceId": "ne-NP-HemkalaNeural",
+        "name": "Hemkala",
+        "gender": "female",
+        "voiceName": "Microsoft Hemkala Online (Natural) - Nepali (Nepal)"
+      },
+      {
+        "voiceId": "ne-NP-SagarNeural",
+        "name": "Sagar",
+        "gender": "male",
+        "voiceName": "Microsoft Sagar Online (Natural) - Nepali (Nepal)"
+      }
+    ]
+  },
+  "nl-BE": {
+    "lang": "Dutch (Belgium)",
+    "voices": [
+      {
+        "voiceId": "nl-BE-DenaNeural",
+        "name": "Dena",
+        "gender": "female",
+        "voiceName": "Microsoft Dena Online (Natural) - Dutch (Belgium)"
+      },
+      {
+        "voiceId": "nl-BE-ArnaudNeural",
+        "name": "Arnaud",
+        "gender": "male",
+        "voiceName": "Microsoft Arnaud Online (Natural) - Dutch (Belgium)"
+      }
+    ]
+  },
+  "nl-NL": {
+    "lang": "Dutch (Netherlands)",
+    "voices": [
+      {
+        "voiceId": "nl-NL-FennaNeural",
+        "name": "Fenna",
+        "gender": "female",
+        "voiceName": "Microsoft Fenna Online (Natural) - Dutch (Netherlands)"
+      },
+      {
+        "voiceId": "nl-NL-MaartenNeural",
+        "name": "Maarten",
+        "gender": "male",
+        "voiceName": "Microsoft Maarten Online (Natural) - Dutch (Netherlands)"
+      },
+      {
+        "voiceId": "nl-NL-ColetteNeural",
+        "name": "Colette",
+        "gender": "female",
+        "voiceName": "Microsoft Colette Online (Natural) - Dutch (Netherlands)"
+      }
+    ]
+  },
+  "or-IN": {
+    "lang": "Odia (India)",
+    "voices": [
+      {
+        "voiceId": "or-IN-SubhasiniNeural",
+        "name": "Subhasini",
+        "gender": "female"
+      },
+      {
+        "voiceId": "or-IN-SukantNeural",
+        "name": "Sukant",
+        "gender": "male"
+      }
+    ]
+  },
+  "pa-IN": {
+    "lang": "Punjabi (India)",
+    "voices": [
+      {
+        "voiceId": "pa-IN-OjasNeural",
+        "name": "Ojas",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pa-IN-VaaniNeural",
+        "name": "Vaani",
+        "gender": "female"
+      }
+    ]
+  },
+  "pl-PL": {
+    "lang": "Polish (Poland)",
+    "voices": [
+      {
+        "voiceId": "pl-PL-AgnieszkaNeural",
+        "name": "Agnieszka",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pl-PL-MarekNeural",
+        "name": "Marek",
+        "gender": "male",
+        "voiceName": "Microsoft Marek Online (Natural) - Polish (Poland)"
+      },
+      {
+        "voiceId": "pl-PL-ZofiaNeural",
+        "name": "Zofia",
+        "gender": "female",
+        "voiceName": "Microsoft Zofia Online (Natural) - Polish (Poland)"
+      }
+    ]
+  },
+  "ps-AF": {
+    "lang": "Pashto (Afghanistan)",
+    "voices": [
+      {
+        "voiceId": "ps-AF-LatifaNeural",
+        "name": "Latifa",
+        "gender": "female",
+        "voiceName": "Microsoft Latifa Online (Natural) - Pashto (Afghanistan)"
+      },
+      {
+        "voiceId": "ps-AF-GulNawazNeural",
+        "name": "GulNawaz",
+        "gender": "male",
+        "voiceName": "Microsoft GulNawaz Online (Natural) - Pashto (Afghanistan)"
+      }
+    ]
+  },
+  "pt-BR": {
+    "lang": "Portuguese (Brazil)",
+    "voices": [
+      {
+        "voiceId": "pt-BR-FranciscaNeural",
+        "name": "Francisca",
+        "gender": "female",
+        "voiceName": "Microsoft Francisca Online (Natural) - Portuguese (Brazil)"
+      },
+      {
+        "voiceId": "pt-BR-AntonioNeural",
+        "name": "Antonio",
+        "gender": "male",
+        "voiceName": "Microsoft Antonio Online (Natural) - Portuguese (Brazil)"
+      },
+      {
+        "voiceId": "pt-BR-MacerioMultilingualNeural",
+        "name": "MacerioMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-ThalitaMultilingualNeural",
+        "name": "ThalitaMultilingual",
+        "gender": "female",
+        "voiceName": "Microsoft ThalitaMultilingual Online (Natural) - Portuguese (Brazil)"
+      },
+      {
+        "voiceId": "pt-BR-BrendaNeural",
+        "name": "Brenda",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-DonatoNeural",
+        "name": "Donato",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-ElzaNeural",
+        "name": "Elza",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-FabioNeural",
+        "name": "Fabio",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-GiovannaNeural",
+        "name": "Giovanna",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-HumbertoNeural",
+        "name": "Humberto",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-JulioNeural",
+        "name": "Julio",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-LeilaNeural",
+        "name": "Leila",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-LeticiaNeural",
+        "name": "Leticia",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-ManuelaNeural",
+        "name": "Manuela",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-NicolauNeural",
+        "name": "Nicolau",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-ThalitaNeural",
+        "name": "Thalita",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-ValerioNeural",
+        "name": "Valerio",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-YaraNeural",
+        "name": "Yara",
+        "gender": "female"
+      },
+      {
+        "voiceId": "pt-BR-Macerio:DragonHDLatestNeural",
+        "name": "Macerio:DragonHDLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "pt-BR-Thalita:DragonHDLatestNeural",
+        "name": "Thalita:DragonHDLatest",
+        "gender": "female"
+      }
+    ]
+  },
+  "pt-PT": {
+    "lang": "Portuguese (Portugal)",
+    "voices": [
+      {
+        "voiceId": "pt-PT-RaquelNeural",
+        "name": "Raquel",
+        "gender": "female",
+        "voiceName": "Microsoft Raquel Online (Natural) - Portuguese (Portugal)"
+      },
+      {
+        "voiceId": "pt-PT-DuarteNeural",
+        "name": "Duarte",
+        "gender": "male",
+        "voiceName": "Microsoft Duarte Online (Natural) - Portuguese (Portugal)"
+      },
+      {
+        "voiceId": "pt-PT-FernandaNeural",
+        "name": "Fernanda",
+        "gender": "female"
+      }
+    ]
+  },
+  "ro-RO": {
+    "lang": "Romanian (Romania)",
+    "voices": [
+      {
+        "voiceId": "ro-RO-AlinaNeural",
+        "name": "Alina",
+        "gender": "female",
+        "voiceName": "Microsoft Alina Online (Natural) - Romanian (Romania)"
+      },
+      {
+        "voiceId": "ro-RO-EmilNeural",
+        "name": "Emil",
+        "gender": "male",
+        "voiceName": "Microsoft Emil Online (Natural) - Romanian (Romania)"
+      }
+    ]
+  },
+  "ru-RU": {
+    "lang": "Russian (Russia)",
+    "voices": [
+      {
+        "voiceId": "ru-RU-SvetlanaNeural",
+        "name": "Svetlana",
+        "gender": "female",
+        "voiceName": "Microsoft Svetlana Online (Natural) - Russian (Russia)"
+      },
+      {
+        "voiceId": "ru-RU-DmitryNeural",
+        "name": "Dmitry",
+        "gender": "male",
+        "voiceName": "Microsoft Dmitry Online (Natural) - Russian (Russia)"
+      },
+      {
+        "voiceId": "ru-RU-DariyaNeural",
+        "name": "Dariya",
+        "gender": "female"
+      }
+    ]
+  },
+  "si-LK": {
+    "lang": "Sinhala (Sri Lanka)",
+    "voices": [
+      {
+        "voiceId": "si-LK-ThiliniNeural",
+        "name": "Thilini",
+        "gender": "female",
+        "voiceName": "Microsoft Thilini Online (Natural) - Sinhala (Sri Lanka)"
+      },
+      {
+        "voiceId": "si-LK-SameeraNeural",
+        "name": "Sameera",
+        "gender": "male",
+        "voiceName": "Microsoft Sameera Online (Natural) - Sinhala (Sri Lanka)"
+      }
+    ]
+  },
+  "sk-SK": {
+    "lang": "Slovak (Slovakia)",
+    "voices": [
+      {
+        "voiceId": "sk-SK-ViktoriaNeural",
+        "name": "Viktoria",
+        "gender": "female",
+        "voiceName": "Microsoft Viktoria Online (Natural) - Slovak (Slovakia)"
+      },
+      {
+        "voiceId": "sk-SK-LukasNeural",
+        "name": "Lukas",
+        "gender": "male",
+        "voiceName": "Microsoft Lukas Online (Natural) - Slovak (Slovakia)"
+      }
+    ]
+  },
+  "sl-SI": {
+    "lang": "Slovenian (Slovenia)",
+    "voices": [
+      {
+        "voiceId": "sl-SI-PetraNeural",
+        "name": "Petra",
+        "gender": "female",
+        "voiceName": "Microsoft Petra Online (Natural) - Slovenian (Slovenia)"
+      },
+      {
+        "voiceId": "sl-SI-RokNeural",
+        "name": "Rok",
+        "gender": "male",
+        "voiceName": "Microsoft Rok Online (Natural) - Slovenian (Slovenia)"
+      }
+    ]
+  },
+  "so-SO": {
+    "lang": "Somali (Somalia)",
+    "voices": [
+      {
+        "voiceId": "so-SO-UbaxNeural",
+        "name": "Ubax",
+        "gender": "female",
+        "voiceName": "Microsoft Ubax Online (Natural) - Somali (Somalia)"
+      },
+      {
+        "voiceId": "so-SO-MuuseNeural",
+        "name": "Muuse",
+        "gender": "male",
+        "voiceName": "Microsoft Muuse Online (Natural) - Somali (Somalia)"
+      }
+    ]
+  },
+  "sq-AL": {
+    "lang": "Albanian (Albania)",
+    "voices": [
+      {
+        "voiceId": "sq-AL-AnilaNeural",
+        "name": "Anila",
+        "gender": "female",
+        "voiceName": "Microsoft Anila Online (Natural) - Albanian (Albania)"
+      },
+      {
+        "voiceId": "sq-AL-IlirNeural",
+        "name": "Ilir",
+        "gender": "male",
+        "voiceName": "Microsoft Ilir Online (Natural) - Albanian (Albania)"
+      }
+    ]
+  },
+  "sr-LATN-RS": {
+    "lang": "Serbian (Latin, Serbia)",
+    "voices": [
+      {
+        "voiceId": "sr-Latn-RS-NicholasNeural",
+        "name": "Nicholas",
+        "gender": "male",
+        "voiceName": "Microsoft Nicholas Online (Natural) - Serbian (Serbia)"
+      },
+      {
+        "voiceId": "sr-Latn-RS-SophieNeural",
+        "name": "Sophie",
+        "gender": "female",
+        "voiceName": "Microsoft Sophie Online (Natural) - Serbian (Serbia)"
+      }
+    ]
+  },
+  "sr-RS": {
+    "lang": "Serbian (Cyrillic, Serbia)",
+    "voices": [
+      {
+        "voiceId": "sr-RS-SophieNeural",
+        "name": "Sophie",
+        "gender": "female",
+        "voiceName": "Microsoft Sophie Online (Natural) - Serbian (Serbia)"
+      },
+      {
+        "voiceId": "sr-RS-NicholasNeural",
+        "name": "Nicholas",
+        "gender": "male",
+        "voiceName": "Microsoft Nicholas Online (Natural) - Serbian (Serbia)"
+      }
+    ]
+  },
+  "su-ID": {
+    "lang": "Sundanese (Indonesia)",
+    "voices": [
+      {
+        "voiceId": "su-ID-TutiNeural",
+        "name": "Tuti",
+        "gender": "female",
+        "voiceName": "Microsoft Tuti Online (Natural) - Sundanese (Indonesia)"
+      },
+      {
+        "voiceId": "su-ID-JajangNeural",
+        "name": "Jajang",
+        "gender": "male",
+        "voiceName": "Microsoft Jajang Online (Natural) - Sundanese (Indonesia)"
+      }
+    ]
+  },
+  "sv-SE": {
+    "lang": "Swedish (Sweden)",
+    "voices": [
+      {
+        "voiceId": "sv-SE-SofieNeural",
+        "name": "Sofie",
+        "gender": "female",
+        "voiceName": "Microsoft Sofie Online (Natural) - Swedish (Sweden)"
+      },
+      {
+        "voiceId": "sv-SE-MattiasNeural",
+        "name": "Mattias",
+        "gender": "male",
+        "voiceName": "Microsoft Mattias Online (Natural) - Swedish (Sweden)"
+      },
+      {
+        "voiceId": "sv-SE-HilleviNeural",
+        "name": "Hillevi",
+        "gender": "female"
+      }
+    ]
+  },
+  "sw-KE": {
+    "lang": "Kiswahili (Kenya)",
+    "voices": [
+      {
+        "voiceId": "sw-KE-ZuriNeural",
+        "name": "Zuri",
+        "gender": "female",
+        "voiceName": "Microsoft Zuri Online (Natural) - Swahili (Kenya)"
+      },
+      {
+        "voiceId": "sw-KE-RafikiNeural",
+        "name": "Rafiki",
+        "gender": "male",
+        "voiceName": "Microsoft Rafiki Online (Natural) - Swahili (Kenya)"
+      }
+    ]
+  },
+  "sw-TZ": {
+    "lang": "Kiswahili (Tanzania)",
+    "voices": [
+      {
+        "voiceId": "sw-TZ-RehemaNeural",
+        "name": "Rehema",
+        "gender": "female",
+        "voiceName": "Microsoft Rehema Online (Natural) - Swahili (Tanzania)"
+      },
+      {
+        "voiceId": "sw-TZ-DaudiNeural",
+        "name": "Daudi",
+        "gender": "male",
+        "voiceName": "Microsoft Daudi Online (Natural) - Swahili (Tanzania)"
+      }
+    ]
+  },
+  "ta-IN": {
+    "lang": "Tamil (India)",
+    "voices": [
+      {
+        "voiceId": "ta-IN-PallaviNeural",
+        "name": "Pallavi",
+        "gender": "female",
+        "voiceName": "Microsoft Pallavi Online (Natural) - Tamil (India)"
+      },
+      {
+        "voiceId": "ta-IN-ValluvarNeural",
+        "name": "Valluvar",
+        "gender": "male",
+        "voiceName": "Microsoft Valluvar Online (Natural) - Tamil (India)"
+      }
+    ]
+  },
+  "ta-LK": {
+    "lang": "Tamil (Sri Lanka)",
+    "voices": [
+      {
+        "voiceId": "ta-LK-SaranyaNeural",
+        "name": "Saranya",
+        "gender": "female",
+        "voiceName": "Microsoft Saranya Online (Natural) - Tamil (Sri Lanka)"
+      },
+      {
+        "voiceId": "ta-LK-KumarNeural",
+        "name": "Kumar",
+        "gender": "male",
+        "voiceName": "Microsoft Kumar Online (Natural) - Tamil (Sri Lanka)"
+      }
+    ]
+  },
+  "ta-MY": {
+    "lang": "Tamil (Malaysia)",
+    "voices": [
+      {
+        "voiceId": "ta-MY-KaniNeural",
+        "name": "Kani",
+        "gender": "female",
+        "voiceName": "Microsoft Kani Online (Natural) - Tamil (Malaysia)"
+      },
+      {
+        "voiceId": "ta-MY-SuryaNeural",
+        "name": "Surya",
+        "gender": "male",
+        "voiceName": "Microsoft Surya Online (Natural) - Tamil (Malaysia)"
+      }
+    ]
+  },
+  "ta-SG": {
+    "lang": "Tamil (Singapore)",
+    "voices": [
+      {
+        "voiceId": "ta-SG-VenbaNeural",
+        "name": "Venba",
+        "gender": "female",
+        "voiceName": "Microsoft Venba Online (Natural) - Tamil (Singapore)"
+      },
+      {
+        "voiceId": "ta-SG-AnbuNeural",
+        "name": "Anbu",
+        "gender": "male",
+        "voiceName": "Microsoft Anbu Online (Natural) - Tamil (Singapore)"
+      }
+    ]
+  },
+  "te-IN": {
+    "lang": "Telugu (India)",
+    "voices": [
+      {
+        "voiceId": "te-IN-ShrutiNeural",
+        "name": "Shruti",
+        "gender": "female",
+        "voiceName": "Microsoft Shruti Online (Natural) - Telugu (India)"
+      },
+      {
+        "voiceId": "te-IN-MohanNeural",
+        "name": "Mohan",
+        "gender": "male",
+        "voiceName": "Microsoft Mohan Online (Natural) - Telugu (India)"
+      }
+    ]
+  },
+  "th-TH": {
+    "lang": "Thai (Thailand)",
+    "voices": [
+      {
+        "voiceId": "th-TH-PremwadeeNeural",
+        "name": "Premwadee",
+        "gender": "female",
+        "voiceName": "Microsoft Premwadee Online (Natural) - Thai (Thailand)"
+      },
+      {
+        "voiceId": "th-TH-NiwatNeural",
+        "name": "Niwat",
+        "gender": "male",
+        "voiceName": "Microsoft Niwat Online (Natural) - Thai (Thailand)"
+      },
+      {
+        "voiceId": "th-TH-AcharaNeural",
+        "name": "Achara",
+        "gender": "female"
+      }
+    ]
+  },
+  "tr-TR": {
+    "lang": "Turkish (Türkiye)",
+    "voices": [
+      {
+        "voiceId": "tr-TR-EmelNeural",
+        "name": "Emel",
+        "gender": "female",
+        "voiceName": "Microsoft Emel Online (Natural) - Turkish (Turkey)"
+      },
+      {
+        "voiceId": "tr-TR-AhmetNeural",
+        "name": "Ahmet",
+        "gender": "male",
+        "voiceName": "Microsoft Ahmet Online (Natural) - Turkish (Türkiye)"
+      }
+    ]
+  },
+  "uk-UA": {
+    "lang": "Ukrainian (Ukraine)",
+    "voices": [
+      {
+        "voiceId": "uk-UA-PolinaNeural",
+        "name": "Polina",
+        "gender": "female",
+        "voiceName": "Microsoft Polina Online (Natural) - Ukrainian (Ukraine)"
+      },
+      {
+        "voiceId": "uk-UA-OstapNeural",
+        "name": "Ostap",
+        "gender": "male",
+        "voiceName": "Microsoft Ostap Online (Natural) - Ukrainian (Ukraine)"
+      }
+    ]
+  },
+  "ur-IN": {
+    "lang": "Urdu (India)",
+    "voices": [
+      {
+        "voiceId": "ur-IN-GulNeural",
+        "name": "Gul",
+        "gender": "female",
+        "voiceName": "Microsoft Gul Online (Natural) - Urdu (India)"
+      },
+      {
+        "voiceId": "ur-IN-SalmanNeural",
+        "name": "Salman",
+        "gender": "male",
+        "voiceName": "Microsoft Salman Online (Natural) - Urdu (India)"
+      }
+    ]
+  },
+  "ur-PK": {
+    "lang": "Urdu (Pakistan)",
+    "voices": [
+      {
+        "voiceId": "ur-PK-UzmaNeural",
+        "name": "Uzma",
+        "gender": "female",
+        "voiceName": "Microsoft Uzma Online (Natural) - Urdu (Pakistan)"
+      },
+      {
+        "voiceId": "ur-PK-AsadNeural",
+        "name": "Asad",
+        "gender": "male",
+        "voiceName": "Microsoft Asad Online (Natural) - Urdu (Pakistan)"
+      }
+    ]
+  },
+  "uz-UZ": {
+    "lang": "Uzbek (Latin, Uzbekistan)",
+    "voices": [
+      {
+        "voiceId": "uz-UZ-MadinaNeural",
+        "name": "Madina",
+        "gender": "female",
+        "voiceName": "Microsoft Madina Online (Natural) - Uzbek (Uzbekistan)"
+      },
+      {
+        "voiceId": "uz-UZ-SardorNeural",
+        "name": "Sardor",
+        "gender": "male",
+        "voiceName": "Microsoft Sardor Online (Natural) - Uzbek (Uzbekistan)"
+      }
+    ]
+  },
+  "vi-VN": {
+    "lang": "Vietnamese (Vietnam)",
+    "voices": [
+      {
+        "voiceId": "vi-VN-HoaiMyNeural",
+        "name": "HoaiMy",
+        "gender": "female",
+        "voiceName": "Microsoft HoaiMy Online (Natural) - Vietnamese (Vietnam)"
+      },
+      {
+        "voiceId": "vi-VN-NamMinhNeural",
+        "name": "NamMinh",
+        "gender": "male",
+        "voiceName": "Microsoft NamMinh Online (Natural) - Vietnamese (Vietnam)"
+      }
+    ]
+  },
+  "wuu-CN": {
+    "lang": "Chinese (Wu, Simplified)",
+    "voices": [
+      {
+        "voiceId": "wuu-CN-XiaotongNeural",
+        "name": "Xiaotong",
+        "gender": "female"
+      },
+      {
+        "voiceId": "wuu-CN-YunzheNeural",
+        "name": "Yunzhe",
+        "gender": "male"
+      }
+    ]
+  },
+  "yue-CN": {
+    "lang": "Chinese (Cantonese, Simplified)",
+    "voices": [
+      {
+        "voiceId": "yue-CN-XiaoMinNeural",
+        "name": "XiaoMin",
+        "gender": "female"
+      },
+      {
+        "voiceId": "yue-CN-YunSongNeural",
+        "name": "YunSong",
+        "gender": "male"
+      }
+    ]
+  },
+  "zh-CN": {
+    "lang": "Chinese (Mandarin, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-XiaoxiaoNeural",
+        "name": "Xiaoxiao",
+        "gender": "female",
+        "voiceName": "Microsoft Xiaoxiao Online (Natural) - Chinese (Mainland)"
+      },
+      {
+        "voiceId": "zh-CN-YunxiNeural",
+        "name": "Yunxi",
+        "gender": "male",
+        "voiceName": "Microsoft Yunxi Online (Natural) - Chinese (Mainland)"
+      },
+      {
+        "voiceId": "zh-CN-YunjianNeural",
+        "name": "Yunjian",
+        "gender": "male",
+        "voiceName": "Microsoft Yunjian Online (Natural) - Chinese (Mainland)"
+      },
+      {
+        "voiceId": "zh-CN-XiaoyiNeural",
+        "name": "Xiaoyi",
+        "gender": "female",
+        "voiceName": "Microsoft Xiaoyi Online (Natural) - Chinese (Mainland)"
+      },
+      {
+        "voiceId": "zh-CN-YunyangNeural",
+        "name": "Yunyang",
+        "gender": "male",
+        "voiceName": "Microsoft Yunyang Online (Natural) - Chinese (Mainland)"
+      },
+      {
+        "voiceId": "zh-CN-XiaochenNeural",
+        "name": "Xiaochen",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaochenMultilingualNeural",
+        "name": "XiaochenMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaohanNeural",
+        "name": "Xiaohan",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaomengNeural",
+        "name": "Xiaomeng",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaomoNeural",
+        "name": "Xiaomo",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoqiuNeural",
+        "name": "Xiaoqiu",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaorouNeural",
+        "name": "Xiaorou",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoruiNeural",
+        "name": "Xiaorui",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoshuangNeural",
+        "name": "Xiaoshuang",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoxiaoDialectsNeural",
+        "name": "XiaoxiaoDialects",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoxiaoMultilingualNeural",
+        "name": "XiaoxiaoMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoyanNeural",
+        "name": "Xiaoyan",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoyouNeural",
+        "name": "Xiaoyou",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaoyuMultilingualNeural",
+        "name": "XiaoyuMultilingual",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-XiaozhenNeural",
+        "name": "Xiaozhen",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-YunfengNeural",
+        "name": "Yunfeng",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-YunhaoNeural",
+        "name": "Yunhao",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-YunjieNeural",
+        "name": "Yunjie",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-YunxiaNeural",
+        "name": "Yunxia",
+        "gender": "male",
+        "voiceName": "Microsoft Yunxia Online (Natural) - Chinese (Mainland)"
+      },
+      {
+        "voiceId": "zh-CN-YunxiaoMultilingualNeural",
+        "name": "YunxiaoMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-YunyeNeural",
+        "name": "Yunye",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-YunyiMultilingualNeural",
+        "name": "YunyiMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-YunzeNeural",
+        "name": "Yunze",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-Xiaochen:DragonHDFlashLatestNeural",
+        "name": "Xiaochen:DragonHDFlashLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-Xiaoxiao:DragonHDFlashLatestNeural",
+        "name": "Xiaoxiao:DragonHDFlashLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-Xiaoxiao2:DragonHDFlashLatestNeural",
+        "name": "Xiaoxiao2:DragonHDFlashLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-YunfanMultilingualNeural",
+        "name": "YunfanMultilingual",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-Yunxiao:DragonHDFlashLatestNeural",
+        "name": "Yunxiao:DragonHDFlashLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-Yunye:DragonHDFlashLatestNeural",
+        "name": "Yunye:DragonHDFlashLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-Yunyi:DragonHDFlashLatestNeural",
+        "name": "Yunyi:DragonHDFlashLatest",
+        "gender": "male"
+      },
+      {
+        "voiceId": "zh-CN-Xiaochen:DragonHDLatestNeural",
+        "name": "Xiaochen:DragonHDLatest",
+        "gender": "female"
+      },
+      {
+        "voiceId": "zh-CN-Yunfan:DragonHDLatestNeural",
+        "name": "Yunfan:DragonHDLatest",
+        "gender": "male"
+      }
+    ]
+  },
+  "zh-CN-GUANGXI": {
+    "lang": "Chinese (Guangxi Accent Mandarin, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-guangxi-YunqiNeural",
+        "name": "Yunqi",
+        "gender": "male"
+      }
+    ]
+  },
+  "zh-CN-henan": {
+    "lang": "Chinese (Zhongyuan Mandarin Henan, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-henan-YundengNeural",
+        "name": "Yundeng",
+        "gender": "male"
+      }
+    ]
+  },
+  "zh-CN-liaoning": {
+    "lang": "Chinese (Northeastern Mandarin, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-liaoning-XiaobeiNeural",
+        "name": "Xiaobei",
+        "gender": "female",
+        "voiceName": "Microsoft Xiaobei Online (Natural) - Chinese (Northeastern Mandarin)"
+      },
+      {
+        "voiceId": "zh-CN-liaoning-YunbiaoNeural",
+        "name": "Yunbiao",
+        "gender": "male"
+      }
+    ]
+  },
+  "zh-CN-shaanxi": {
+    "lang": "Chinese (Zhongyuan Mandarin Shaanxi, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-shaanxi-XiaoniNeural",
+        "name": "Xiaoni",
+        "gender": "female",
+        "voiceName": "Microsoft Xiaoni Online (Natural) - Chinese (Zhongyuan Mandarin Shaanxi)"
+      }
+    ]
+  },
+  "zh-CN-shandong": {
+    "lang": "Chinese (Jilu Mandarin, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-shandong-YunxiangNeural",
+        "name": "Yunxiang",
+        "gender": "male"
+      }
+    ]
+  },
+  "zh-CN-sichuan": {
+    "lang": "Chinese (Southwestern Mandarin, Simplified)",
+    "voices": [
+      {
+        "voiceId": "zh-CN-sichuan-YunxiNeural",
+        "name": "Yunxi",
+        "gender": "male",
+        "voiceName": "Microsoft Yunxi Online (Natural) - Chinese (Mainland)"
+      }
+    ]
+  },
+  "zh-HK": {
+    "lang": "Chinese (Cantonese, Traditional)",
+    "voices": [
+      {
+        "voiceId": "zh-HK-HiuMaanNeural",
+        "name": "HiuMaan",
+        "gender": "female",
+        "voiceName": "Microsoft HiuMaan Online (Natural) - Chinese (Hong Kong SAR)"
+      },
+      {
+        "voiceId": "zh-HK-WanLungNeural",
+        "name": "WanLung",
+        "gender": "male",
+        "voiceName": "Microsoft WanLung Online (Natural) - Chinese (Hong Kong SAR)"
+      },
+      {
+        "voiceId": "zh-HK-HiuGaaiNeural",
+        "name": "HiuGaai",
+        "gender": "female",
+        "voiceName": "Microsoft HiuGaai Online (Natural) - Chinese (Cantonese Traditional)"
+      }
+    ]
+  },
+  "zh-TW": {
+    "lang": "Chinese (Taiwanese Mandarin, Traditional)",
+    "voices": [
+      {
+        "voiceId": "zh-TW-HsiaoChenNeural",
+        "name": "HsiaoChen",
+        "gender": "female",
+        "voiceName": "Microsoft HsiaoChen Online (Natural) - Chinese (Taiwan)"
+      },
+      {
+        "voiceId": "zh-TW-YunJheNeural",
+        "name": "YunJhe",
+        "gender": "male",
+        "voiceName": "Microsoft YunJhe Online (Natural) - Chinese (Taiwan)"
+      },
+      {
+        "voiceId": "zh-TW-HsiaoYuNeural",
+        "name": "HsiaoYu",
+        "gender": "female",
+        "voiceName": "Microsoft HsiaoYu Online (Natural) - Chinese (Taiwanese Mandarin)"
+      }
+    ]
+  },
+  "zu-ZA": {
+    "lang": "isiZulu (South Africa)",
+    "voices": [
+      {
+        "voiceId": "zu-ZA-ThandoNeural",
+        "name": "Thando",
+        "gender": "female",
+        "voiceName": "Microsoft Thando Online (Natural) - Zulu (South Africa)"
+      },
+      {
+        "voiceId": "zu-ZA-ThembaNeural",
+        "name": "Themba",
+        "gender": "male",
+        "voiceName": "Microsoft Themba Online (Natural) - Zulu (South Africa)"
+      }
+    ]
+  }
+}

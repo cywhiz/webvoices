@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Speech Synthesis API Voices</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-microphone-alt"></i> Web Speech Synthesis API Voices</h1>
+            <p class="subtitle">This table shows all available voices in your browser's speech synthesis engine. Select a voice to test it with custom text.</p>
+        </header>
+
+        <div class="card">
+            <div class="controls">
+                <div class="controls-row">
+                    <div class="control-group">
+                        <label for="languageFilter"><i class="fas fa-globe"></i> Filter by Language</label>
+                        <select id="languageFilter">
+                            <option value="all">All Languages</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="genderFilter"><i class="fas fa-venus-mars"></i> Filter by Gender</label>
+                        <select id="genderFilter">
+                            <option value="all">All Genders</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="search"><i class="fas fa-search"></i> Search by Name</label>
+                        <input type="text" id="search" placeholder="Enter voice name...">
+                    </div>
+                </div>
+
+                <div class="test-controls">
+                    <div class="control-group text-input-group">
+                        <label for="testText"><i class="fas fa-comment-alt"></i> Text to Speak</label>
+                <input type="text" id="testText" value="Hello! This is a demonstration of the Web Speech Synthesis API. You can hear how different voices sound with this text.">
+                    </div>
+                    <div class="control-group button-group">
+                        <label>&nbsp;</label>
+                        <div class="button-container">
+                            <button id="speakBtn" class="small-btn">
+                                <i class="fas fa-play"></i> Speak
+                            </button>
+                            <button id="stopBtn" class="small-btn">
+                                <i class="fas fa-stop"></i> Stop
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table id="voicesTable">
+                    <thead>
+                        <tr>
+                            <th width="5%">#</th>
+                            <th width="25%">Voice Name</th>
+                            <th width="15%">Language</th>
+                            <th width="10%">Gender</th>
+                            <th width="30%">Voice ID</th>
+                            <th width="15%">Test</th>
+                        </tr>
+                    </thead>
+                    <tbody id="voicesTableBody">
+                        <tr>
+                            <td colspan="6" class="loading">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                <p>Loading voices...</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="stats">
+                <div id="totalVoices">Total Voices: Loading...</div>
+                <div id="filteredVoices">Filtered Voices: Loading...</div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Web Speech Synthesis API Demo | Note: Voice availability depends on your browser and operating system</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM elements
+            const voicesTableBody = document.getElementById('voicesTableBody');
+            const languageFilter = document.getElementById('languageFilter');
+            const genderFilter = document.getElementById('genderFilter');
+            const searchInput = document.getElementById('search');
+            const testText = document.getElementById('testText');
+            const speakBtn = document.getElementById('speakBtn');
+            const stopBtn = document.getElementById('stopBtn');
+            const totalVoicesElement = document.getElementById('totalVoices');
+            const filteredVoicesElement = document.getElementById('filteredVoices');
+
+            // Data
+            let tableData = {};
+            let voices = [];
+            let filteredVoices = [];
+            let currentVoice = null;
+
+            // Translations for test text
+            let translations = {};
+            fetch('./translations.json')
+                .then(response => response.json())
+                .then(data => {
+                    translations = data;
+                })
+                .catch(error => {
+                    console.error('Failed to load translations:', error);
+                    translations = {
+                        'en': "Hello! This is a demonstration of the Web Speech Synthesis API. You can hear how different voices sound with this text."
+                    };
+                });
+
+            // Load voices.json for reference data
+            const loadTableData = fetch('./voices.json')
+                .then(response => response.json())
+                .then(data => {
+                    tableData = data;
+                    // Don't process voices here - wait for browser voices
+                })
+                .catch(error => {
+                    console.error('Failed to load voices.json:', error);
+                    // Continue without reference data
+                });
+
+            // Extract voice name from browser voice name
+            function extractVoiceName(browserVoiceName) {
+                if (!browserVoiceName.startsWith("Microsoft")) {
+                    // Simple name like "David"
+                    return browserVoiceName;
+                } else {
+                    // Match pattern like "Microsoft David Online (Natural) - English (United States)" or "Microsoft David - English (United States)"
+                    const match = browserVoiceName.match(/Microsoft ([^ -]+)/);
+                    return match ? match[1] : null;
+                }
+            }
+
+            // Find reference data by extracted name
+            function findReferenceData(extractedName) {
+                for (const locale in tableData) {
+                    for (const voice of tableData[locale].voices) {
+                        if (voice.name === extractedName) {
+                            return {
+                                voiceId: voice.voiceId,
+                                gender: voice.gender,
+                                lang: tableData[locale].lang
+                            };
+                        }
+                    }
+                }
+                return null;
+            }
+
+            // Load browser voices
+            function loadVoices() {
+                const browserVoices = window.speechSynthesis.getVoices();
+
+                if (browserVoices.length === 0) {
+                    voicesTableBody.innerHTML = `
+                        <tr>
+                            <td colspan="6" class="error">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>No voices available. Please check your browser settings.</p>
+                                <p>Note: Some browsers require a page refresh to load voices.</p>
+                            </td>
+                        </tr>
+                    `;
+                    totalVoicesElement.textContent = 'Total Voices: 0';
+                    filteredVoicesElement.textContent = 'Filtered Voices: 0';
+                    return;
+                }
+
+                // Process browser voices and enrich with reference data
+                voices = browserVoices.map(browserVoice => {
+                    const extractedName = extractVoiceName(browserVoice.name);
+                    const referenceData = extractedName ? findReferenceData(extractedName) : null;
+
+                    return {
+                        voice: browserVoice,
+                        name: browserVoice.name,
+                        lang: browserVoice.lang,
+                        localService: browserVoice.localService,
+                        default: browserVoice.default,
+                        voiceId: referenceData ? referenceData.voiceId : browserVoice.lang,
+                        gender: referenceData ? referenceData.gender : 'unknown',
+                        displayLang: referenceData ? referenceData.lang : browserVoice.lang
+                    };
+                });
+
+                // Sort voices by language and name
+                voices.sort((a, b) => {
+                    if (a.lang < b.lang) return -1;
+                    if (a.lang > b.lang) return 1;
+                    if (a.name < b.name) return -1;
+                    if (a.name > b.name) return 1;
+                    return 0;
+                });
+
+                populateLanguageFilter();
+                filteredVoices = [...voices];
+                displayVoices();
+                updateStats();
+            }
+
+            // Handle voices changed event
+            function onVoicesChanged() {
+                loadVoices();
+            }
+
+            // Handle language change
+            function onLanguageChange() {
+                const selectedLanguage = languageFilter.value;
+                if (selectedLanguage !== 'all') {
+                    if (translations[selectedLanguage]) {
+                        testText.value = translations[selectedLanguage];
+                    } else {
+                        const langOnly = selectedLanguage.split('-')[0];
+                        if (translations[langOnly]) {
+                            testText.value = translations[langOnly];
+                        }
+                    }
+                }
+                filterVoices();
+            }
+
+            // Initialize
+            function init() {
+                // Load reference data first
+                loadTableData.finally(() => {
+                    // Load voices when they become available
+                    if (window.speechSynthesis.onvoiceschanged !== undefined) {
+                        window.speechSynthesis.onvoiceschanged = onVoicesChanged;
+                    }
+
+                    // Load voices immediately if available
+                    loadVoices();
+                });
+
+                // Set up event listeners
+                languageFilter.addEventListener('change', onLanguageChange);
+                genderFilter.addEventListener('change', filterVoices);
+                searchInput.addEventListener('input', filterVoices);
+                speakBtn.addEventListener('click', speakText);
+                stopBtn.addEventListener('click', stopSpeaking);
+
+                // Set default test text
+                testText.value = "Hello! This is a demonstration of the Web Speech Synthesis API. You can hear how different voices sound with this text.";
+            }
+
+            // Populate language filter dropdown
+            function populateLanguageFilter() {
+                // Clear existing options (keeping "All Languages")
+                while (languageFilter.options.length > 1) {
+                    languageFilter.remove(1);
+                }
+
+                // Group languages by display name
+                const languageGroups = {};
+
+                voices.forEach(voice => {
+                    const langCode = voice.displayLang || voice.lang;
+                    let display = langCode;
+
+                    if (!langCode.includes('(')) {
+                        try {
+                            const parts = langCode.split('-');
+                            const lang = parts[0];
+                            const region = parts[1];
+                            const langName = new Intl.DisplayNames(['en'], {type: 'language'}).of(lang);
+                            if (region === 'US') {
+                                display = `${langName} (United States)`;
+                            } else {
+                                display = region ? `${langName} (${region})` : langName;
+                            }
+                        } catch (e) {
+                            // Use raw language code if formatting fails
+                        }
+                    }
+
+                    if (!languageGroups[display]) {
+                        languageGroups[display] = voice.lang;
+                    }
+                });
+
+                // Sort display names alphabetically
+                const sortedDisplays = Object.keys(languageGroups).sort();
+
+                // Add language options
+                sortedDisplays.forEach(display => {
+                    const option = document.createElement('option');
+                    option.value = languageGroups[display];
+                    option.textContent = display;
+                    languageFilter.appendChild(option);
+                });
+            }
+
+            // Display voices in the table
+            function displayVoices() {
+                if (filteredVoices.length === 0) {
+                    voicesTableBody.innerHTML = `
+                        <tr>
+                            <td colspan="6" class="no-voices">
+                                <i class="fas fa-info-circle"></i>
+                                <p>No voices match your filters. Try changing your filter settings.</p>
+                            </td>
+                        </tr>
+                    `;
+                    return;
+                }
+
+                let tableHTML = '';
+
+                filteredVoices.forEach((voice, index) => {
+                    // Determine gender class
+                    let genderClass = 'gender-unknown';
+                    let genderText = voice.gender || 'Unknown';
+
+                    if (genderText.toLowerCase() === 'male' || genderText.toLowerCase() === 'm') {
+                        genderClass = 'gender-male';
+                        genderText = 'Male';
+                    } else if (genderText.toLowerCase() === 'female' || genderText.toLowerCase() === 'f') {
+                        genderClass = 'gender-female';
+                        genderText = 'Female';
+                    } else {
+                        genderText = 'Unknown';
+                    }
+
+                    // Format language display
+                    let languageDisplay = voice.displayLang || voice.lang;
+                    if (!languageDisplay.includes('(')) {
+                        try {
+                            const parts = languageDisplay.split('-');
+                            const lang = parts[0];
+                            const region = parts[1];
+                            const langName = new Intl.DisplayNames(['en'], {type: 'language'}).of(lang);
+                            if (region === 'US') {
+                                languageDisplay = `${langName} (United States)`;
+                            } else {
+                                languageDisplay = region ? `${langName} (${region})` : langName;
+                            }
+                        } catch (e) {
+                            // Use raw language code if formatting fails
+                        }
+                    }
+
+                    tableHTML += `
+                        <tr>
+                            <td>${index + 1}</td>
+                            <td class="voice-name">${voice.name}</td>
+                            <td class="voice-language">${languageDisplay}</td>
+                            <td><span class="voice-gender ${genderClass}">${genderText}</span></td>
+                            <td>${voice.voiceId}</td>
+                            <td>
+                                <button class="test-btn" data-voice-index="${voices.indexOf(voice)}">
+                                    <i class="fas fa-play"></i> Test
+                                </button>
+                            </td>
+                        </tr>
+                    `;
+                });
+
+                voicesTableBody.innerHTML = tableHTML;
+
+                // Add event listeners to test buttons
+                document.querySelectorAll('.test-btn').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const voiceIndex = parseInt(this.getAttribute('data-voice-index'));
+                        currentVoice = voices[voiceIndex];
+                        speakText();
+                    });
+                });
+            }
+
+            // Filter voices based on selections
+            function filterVoices() {
+                const selectedLanguage = languageFilter.value;
+                const selectedGender = genderFilter.value;
+                const searchTerm = searchInput.value.toLowerCase();
+
+                filteredVoices = voices.filter(voice => {
+                    // Filter by language
+                    if (selectedLanguage !== 'all') {
+                        if (voice.lang !== selectedLanguage) {
+                            return false;
+                        }
+                    }
+
+                    // Filter by gender
+                    if (selectedGender !== 'all') {
+                        const gender = (voice.gender || '').toLowerCase();
+                        if (selectedGender === 'male' && gender !== 'male' && gender !== 'm') {
+                            return false;
+                        } else if (selectedGender === 'female' && gender !== 'female' && gender !== 'f') {
+                            return false;
+                        }
+                    }
+
+                    // Filter by search term
+                    if (searchTerm && !voice.name.toLowerCase().includes(searchTerm) &&
+                        !voice.lang.toLowerCase().includes(searchTerm)) {
+                        return false;
+                    }
+
+                    return true;
+                });
+
+                displayVoices();
+                updateStats();
+            }
+
+            // Update statistics
+            function updateStats() {
+                totalVoicesElement.textContent = `Total Voices: ${voices.length}`;
+                filteredVoicesElement.textContent = `Filtered Voices: ${filteredVoices.length}`;
+            }
+
+            // Speak the test text
+            function speakText() {
+                // Stop any current speech
+                stopSpeaking();
+
+                // Get the text to speak
+                const text = testText.value.trim();
+                if (!text) {
+                    alert('Please enter some text to speak.');
+                    return;
+                }
+
+                // Use the selected voice directly
+                if (!currentVoice) {
+                    alert('Please select a voice to test.');
+                    return;
+                }
+
+                // Create utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.voice = currentVoice.voice;
+
+                // Set some properties
+                utterance.rate = 1.0;
+                utterance.pitch = 1.0;
+                utterance.volume = 1.0;
+
+                // Speak the text
+                window.speechSynthesis.speak(utterance);
+
+                // Update button state
+                speakBtn.disabled = true;
+                speakBtn.innerHTML = '<i class="fas fa-pause"></i> Speaking...';
+
+                // Re-enable button when speech ends
+                utterance.onend = function() {
+                    speakBtn.disabled = false;
+                    speakBtn.innerHTML = '<i class="fas fa-play"></i> Speak';
+                };
+            }
+
+            // Stop speaking
+            function stopSpeaking() {
+                if (window.speechSynthesis.speaking) {
+                    window.speechSynthesis.cancel();
+                    speakBtn.disabled = false;
+                    speakBtn.innerHTML = '<i class="fas fa-play"></i> Speak';
+                }
+            }
+
+            // Initialize the application
+            init();
+        });
+    </script>
+</body>
+</html>
